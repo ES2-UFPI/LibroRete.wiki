@@ -46,7 +46,7 @@ Classe Interação: Classe para armazenar interações com as principais classes
 APIs Internas: A comunicação entre os módulos pode ser feita por APIs REST. Por exemplo, o módulo de Autenticação disponibiliza uma API para verificar logins, que o módulo de Perfis usa ao editar dados do usuário.
 Eventos Assíncronos: Para atualizações automáticas entre módulos, podem ser usados eventos internos ou tarefas assíncronas. Por exemplo, o módulo de Notificações pode ouvir eventos de novos seguidores ou comentários no módulo de Conteúdo e, automaticamente, enviar notificações aos usuários.
 
-![image](https://github.com/user-attachments/assets/585aeb48-8c78-4b91-8496-615b44d0fd81)
+    ![image](https://github.com/user-attachments/assets/585aeb48-8c78-4b91-8496-615b44d0fd81)
 
 Diagrama com as principais classes dos módulos do backend e as principais operações.
  
