@@ -19,7 +19,8 @@ O módulo **Feed de Postagens** centraliza a experiência de interação dos usu
 * **Comentários**: possibilita aos usuários adicionar comentários às postagens, incentivando a discussão e feedback.  
 
 ## Camada de Negócio
-1. Principais Módulos
+### 1. Principais Módulos
+
 (I). Autenticação e Autorização:
 - Funcionalidades: Gerenciar o registro, login, e controle de acesso dos usuários. Pode incluir autenticação via redes sociais como Facebook ou Google para facilitar o processo de login.
 - Importância: Garante que apenas usuários autorizados possam acessar certas funcionalidades ou dados, além de proteger as informações pessoais dos usuários.
@@ -47,7 +48,8 @@ Como Funciona: Este padrão cria diferentes tipos de conteúdo (como posts e com
 Benefício: Simplifica a adição de novos tipos de conteúdo e a personalização do processo de criação, aumentando a flexibilidade do sistema.
 - Classes:
 Classe Interação: Classe para armazenar interações com as principais classes do sistema.
-2. Comunicação entre Módulos
+
+### 2. Comunicação entre Módulos
 APIs Internas: A comunicação entre os módulos pode ser feita por APIs REST. Por exemplo, o módulo de Autenticação disponibiliza uma API para verificar logins, que o módulo de Perfis usa ao editar dados do usuário.
 Eventos Assíncronos: Para atualizações automáticas entre módulos, podem ser usados eventos internos ou tarefas assíncronas. Por exemplo, o módulo de Notificações pode ouvir eventos de novos seguidores ou comentários no módulo de Conteúdo e, automaticamente, enviar notificações aos usuários.
 
