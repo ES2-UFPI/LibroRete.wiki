@@ -1,5 +1,6 @@
-## Camada de Apresentação
-![Apresentação Principal](https://www.canva.com/design/DAGVGKfdGXk/TzdzGcTitpEJQ4n3n8MYvg/view)
+## Camada de Apresentação  
+
+![image](https://www.canva.com/design/DAGVGKfdGXk/TzdzGcTitpEJQ4n3n8MYvg/view)
 
 Dentre os principais módulos que subdividem a camada de apresentação, pode-se destacar os módulos Usuário, Feed de Postagens e Comunidades.  
   
@@ -21,7 +22,7 @@ O módulo **Feed de Postagens** centraliza a experiência de interação dos usu
 O módulo **Comunidades** oferece um espaço onde os usuários podem se conectar com outros leitores que compartilham interesses semelhantes. Esse módulo permite que os usuários encontrem, participem e criem comunidades temáticas, possibilitando discussões e interações em um ambiente focado e engajador
   
 * **Participação e Gerenciamento**: inclui opções para ingressar ou sair de uma comunidade, assim os usuários podem se juntar a uma comunidade para acompanhar postagens e conversas de interesse.
-* **Postagens**: àrea onde os membros podem fazer postagens relacionadas ao tema da comunidade, permitindo compartilhamento de resenhas, recomendações de livros e tópicos de discussão, incluindo as mesmas interações básicas do feed principal, como curtir, comentar e compartilhar postagens, mas dentro de um contexto comunitário.
+* **Postagens**: área onde os membros podem fazer postagens relacionadas ao tema da comunidade, permitindo compartilhamento de resenhas, recomendações de livros e tópicos de discussão, incluindo as mesmas interações básicas do feed principal, como curtir, comentar e compartilhar postagens, mas dentro de um contexto comunitário.
 * **Discussões**: ferramenta de chat integrada para permitir a troca de mensagens entre membros da comunidade, contendo possibilidades de iniciar e responder a tópicos de conversa, mantendo o foco nas interações entre os participantes sobre temas específicos.
 * **Notificações**: possibilita o envio de notificações para membros sobre novas postagens, interações em suas contribuições e atualizações importantes da comunidade. 
 
