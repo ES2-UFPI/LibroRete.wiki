@@ -8,4 +8,5 @@ Primeiramente, o módulo Usuário gerencia todas as funcionalidades e interaçõ
 A funcionalidade **Cadastro e Login** permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
 
 ## Camada de Negócio
+
 ## Camada de Dados
