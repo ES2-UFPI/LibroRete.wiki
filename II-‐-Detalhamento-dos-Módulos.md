@@ -51,3 +51,4 @@ Eventos Assíncronos: Para atualizações automáticas entre módulos, podem ser
 Diagrama com as principais classes dos módulos do backend e as principais operações.
  
 ## Camada de Dados
+A camada de dados utiliza um banco relacional MySQL para armazenar e gerenciar todas as informações essenciais do sistema, garantindo consistência e integridade nos dados de usuários, postagens e interações.
