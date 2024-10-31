@@ -6,10 +6,10 @@ Dentre os principais módulos que subdividem a camada de apresentação, pode-se
 Primeiramente, o módulo Usuário gerencia todas as funcionalidades e interações específicas dos usuários, sendo responsável por oferecer uma experiência personalizada e segura, permitindo que os usuários criem perfis, gerenciem suas informações e interajam com conteúdo e outros participantes da rede social. Como funcionalidades essenciais inerentes a esse módulo, têm-se o Cadastro e Login, Perfil do Usuário, Seguidores, Bate-papo e Histórico de Atividades.  
 
 * **Cadastro e Login**: permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
-* **Perfil**: permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
-* **Seguidores**: permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
-* **Bate-papo**: permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
-* **Histórico de Atividades**: permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
+* **Perfil**: exibe as informações básicas do usuário, como nome, foto de perfil, biografia, e interesses, compondo uma área onde o usuário pode visualizar suas próprias postagens, resenhas e atividades recentes.
+* **Seguidores**: permite ao usuário seguir outros membros para acompanhar suas postagens e atividades no feed, além de visualizar a lista de seguidores e seguidos.
+* **Bate-papo**: permite aos usuários iniciar conversas diretas e trocar mensagens em tempo real, com notificações para novas mensagens.
+* **Histórico de Atividades**: engloba uma lista das atividades mais recentes do usuário na plataforma, como comentários, curtidas, ou novas postagens, ajudando o usuário a rastrear sua própria interação com o conteúdo e comunidade.
 
 ## Camada de Negócio
 1. Principais Módulos
