@@ -4,6 +4,9 @@ A missão da LibroRete é facilitar a conexão entre leitores e tornar a experi�
 
 Grupo MMYL e uma soluções:
 GUILHERME MANCINI DE SOUSA BARROSO
+
 LAILA TEIXEIRA LOPES
+
 MARIA EDUARDA MENDES LEITE
+
 YGOR FRANCISCO DE CARVALHO MORAIS
