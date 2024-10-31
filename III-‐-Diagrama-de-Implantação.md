@@ -1,6 +1,7 @@
 ## Diagrama de Implantação
 ### Diagrama de implantação do LibroRete:
-![Diagrama](https://1drv.ms/i/c/9e04f7fb0bb139a8/EXZ2dpUfelJDudIS8UwqvXkB147FHe21a0tPhSCiGac5Bw?e=WhZPMh)
+![Captura de tela 2024-10-30 222313](https://github.com/user-attachments/assets/9e88c421-c6e1-4ca3-ad29-a2f77c75ab05)
+
 
 - Os Usuários interagem com a aplicação através de seus navegadores(cliente).
 - As solicitações são enviadas ao Servidor Web, que processa as páginas frontend.
