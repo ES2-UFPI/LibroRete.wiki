@@ -1,5 +1,6 @@
 ## Camada de Apresentação  
 
+![Apresentação Principal](https://github.com/user-attachments/assets/92191d16-81ec-4d89-9709-d530688a88dd)
 
 Dentre os principais módulos que subdividem a camada de apresentação, pode-se destacar os módulos Usuário, Feed de Postagens e Comunidades.  
   
