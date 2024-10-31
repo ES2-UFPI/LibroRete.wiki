@@ -8,5 +8,37 @@ Primeiramente, o módulo Usuário gerencia todas as funcionalidades e interaçõ
 A funcionalidade **Cadastro e Login** permite o registro de novos usuários e o acesso dos usuários cadastrados ao sistema, incluindo a validação de dados e suporte para autenticação segura, como tokens de sessão e recuperação de senha.
 
 ## Camada de Negócio
+1. Principais Módulos
+(I). Autenticação e Autorização:
+- Funcionalidades: Gerenciar o registro, login, e controle de acesso dos usuários. Pode incluir autenticação via redes sociais como Facebook ou Google para facilitar o processo de login.
+- Importância: Garante que apenas usuários autorizados possam acessar certas funcionalidades ou dados, além de proteger as informações pessoais dos usuários.
+- Padrão de Projeto: Template Method
+Como Funciona: Este padrão define os passos básicos para autenticação, permitindo que métodos específicos (como login por senha ou redes sociais) sejam facilmente adicionados.
+Benefício: Mantém o código organizado e fácil de manter, especialmente com múltiplos métodos de autenticação.
+- Classes:
+Classe Usuário: Contém informações e dados de usuário(ex., roles ou permissões).
+
+(II). Gerenciamento de Perfis:
+- Funcionalidades: Permitir que os usuários criem e editem seus perfis, incluindo biografias, listas de livros lidos, favoritos, e interesses literários.
+- Importância: Facilita a personalização da experiência do usuário e a conexão com outros membros da rede com interesses semelhantes.
+- Padrão de Projeto: Observer
+Como Funciona: Este padrão notifica outras partes do sistema quando um usuário atualiza seu perfil. Por exemplo, se um usuário alterar seus interesses de leitura, o sistema de recomendação e as comunidades são atualizados automaticamente.
+Benefício: Permite que diferentes componentes se comuniquem sem estarem diretamente ligados, tornando o sistema mais flexível.
+- Classes:
+Classe Perfil: Armazena informações de perfil do usuário, como biografia e interesses.
+
+
+(III). Gestão de Conteúdo e Interações:
+- Funcionalidades: Criar, editar e excluir posts; permitir interações como curtidas, comentários e compartilhamentos; fornecer busca por livros, perfis e comunidades.
+- Importância: Mantém a plataforma interativa e relevante, incentivando o engajamento social e a troca de interesses literários entre os usuários.
+- Padrão de Projeto: Factory Method
+Como Funciona: Este padrão cria diferentes tipos de conteúdo (como posts e comentários) de forma flexível.
+Benefício: Simplifica a adição de novos tipos de conteúdo e a personalização do processo de criação, aumentando a flexibilidade do sistema.
+- Classes:
+Classe Interação: Classe para armazenar interações com as principais classes do sistema.
+2. Comunicação entre Módulos
+APIs Internas: A comunicação entre os módulos pode ser feita por APIs REST. Por exemplo, o módulo de Autenticação disponibiliza uma API para verificar logins, que o módulo de Perfis usa ao editar dados do usuário.
+Eventos Assíncronos: Para atualizações automáticas entre módulos, podem ser usados eventos internos ou tarefas assíncronas. Por exemplo, o módulo de Notificações pode ouvir eventos de novos seguidores ou comentários no módulo de Conteúdo e, automaticamente, enviar notificações aos usuários
+Figura X - Diagrama com as principais classes dos módulos do backend e as principais operações
 
 ## Camada de Dados
