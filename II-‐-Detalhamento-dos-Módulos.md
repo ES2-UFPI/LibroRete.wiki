@@ -45,6 +45,6 @@ APIs Internas: A comunicação entre os módulos pode ser feita por APIs REST. P
 Eventos Assíncronos: Para atualizações automáticas entre módulos, podem ser usados eventos internos ou tarefas assíncronas. Por exemplo, o módulo de Notificações pode ouvir eventos de novos seguidores ou comentários no módulo de Conteúdo e, automaticamente, enviar notificações aos usuários
 ![image](https://github.com/user-attachments/assets/585aeb48-8c78-4b91-8496-615b44d0fd81)
 
-           Diagrama com as principais classes dos módulos do backend e as principais operações
-
+          Diagrama com as principais classes dos módulos do backend e as principais operações
+ 
 ## Camada de Dados
