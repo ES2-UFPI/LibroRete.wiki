@@ -1,6 +1,5 @@
 ## Camada de Apresentação  
 
-![image](https://www.canva.com/design/DAGVGKfdGXk/TzdzGcTitpEJQ4n3n8MYvg/view)
 
 Dentre os principais módulos que subdividem a camada de apresentação, pode-se destacar os módulos Usuário, Feed de Postagens e Comunidades.  
   
