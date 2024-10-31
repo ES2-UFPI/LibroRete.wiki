@@ -11,7 +11,12 @@ Primeiramente, o módulo Usuário gerencia todas as funcionalidades e interaçõ
 * **Bate-papo**: permite aos usuários iniciar conversas diretas e trocar mensagens em tempo real, com notificações para novas mensagens.
 * **Histórico de Atividades**: engloba uma lista das atividades mais recentes do usuário na plataforma, como comentários, curtidas, ou novas postagens, ajudando o usuário a rastrear sua própria interação com o conteúdo e comunidade.  
   
-O módulo **Feed de Postagens** centraliza a experiência de interação dos usuários com conteúdos, facilitando a visualização, criação e interação com postagens de outros membros da rede social de livros.
+O módulo **Feed de Postagens** centraliza a experiência de interação dos usuários com conteúdos, facilitando a visualização, criação e interação com postagens de outros membros da rede social de livros.  
+  
+* **Exibição de Feed**: apresenta uma lista de postagens feitas por usuários, incluindo elementos visuais claros e bem organizados para cada postagem, destacando o autor, a data, o conteúdo (como resenhas ou fotos) e as interações.
+* **Interações com Postagens**: oferece meios para que o usuário possa curtir ou descurtir uma postagem, comentar e compartilhar, além de incluir uma função para reportar postagens, garantindo que a comunidade permaneça segura e adequada.
+* **Criação e Edição de Postagens**: permite ao usuário criar novos conteúdos, como resenhas de livros ou fotos com legendas, sendo que apenas o autor de uma postagem tem permissão para editar ou excluir sua própria publicação, mantendo o controle do conteúdo.
+* **Comentários**: possibilita aos usuários adicionar comentários às postagens, incentivando a discussão e feedback.  
 
 ## Camada de Negócio
 1. Principais Módulos
