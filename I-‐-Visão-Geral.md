@@ -1,4 +1,7 @@
 # Visão Geral
+![image](https://github.com/user-attachments/assets/6fc46fd5-e45c-4a87-997d-e1aab029e6e8)
+
+
 O projeto será construído seguindo a arquitetura em camadas, especificamente a arquitetura de 3 camadas: Apresentação, Negócio e Dados.
 * A **camada de Apresentação** fornecerá ao usuário interfaces gráficas para que as ações do mesmo sejam capturadas, processadas e enviadas para a camada de negócio. Ex.: A camada de aplicação fornecerá o botão “Cadastrar” que ao clicar, irá gerar um evento que será processado na camada de negócio.
 * A **camada de Negócio** será responsável pelas regras que regem o sistema. Ex.: Assim que o usuário requisitar a mudança de senha, um email será mandado a ele verificando a autenticação.
