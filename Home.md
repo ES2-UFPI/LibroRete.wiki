@@ -3,6 +3,7 @@
 A missão da LibroRete é facilitar a conexão entre leitores e tornar a experiência literária mais interativa e social, oferecendo um espaço para posts, resenhas e recomendações, e promovendo a criação de comunidades em torno de livros e temas literários.
 
 Grupo MMYL e uma soluções:
+
 GUILHERME MANCINI DE SOUSA BARROSO
 
 LAILA TEIXEIRA LOPES
