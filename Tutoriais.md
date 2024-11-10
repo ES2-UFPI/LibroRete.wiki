@@ -136,7 +136,7 @@ Como no exemplo abaixo, é utilizado o comando ```SHOW DATABASES;``` que mostrar
 
 
 
-<h3>Usando o Docker Desktop</h3>
+<h2>Usando o Docker Desktop</h2>
 
 Abra o Docker Desktop e, com os containers ativos, clique no container **db-1**.
 
@@ -157,7 +157,7 @@ Por exemplo:
 
 
 
-<h3>Usando o MySQL Workbench</h3>
+<h2>Usando o MySQL Workbench</h2>
 
 
 Primeiramente, baixe e instale o MySQL Workbench pelo seu <a href="https://dev.mysql.com/downloads/workbench/">site oficial</a>.
