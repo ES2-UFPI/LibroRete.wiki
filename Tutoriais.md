@@ -639,6 +639,46 @@ Há arquivos que não serão utilizados na aplicação e podem ser deletados. S�
 * logo512.png
 * manifest.json
 * robots.txt
-
 <br><br>
 ### Exemplo
+#### Criando nosso primeiro React App
+
+Agora que temos tudo instalado, vamos colocar a mão na massa. O objetivo é fazer um contador simples onde poderemos explorar um pouco do funcionamento de React. Ao final da explicação, teremos esse resultado:
+
+![](https://33333.cdn.cke-cs.com/kSW7V9NHUXugvhoQeFaf/images/577a8408520da743f08d3ffb2d79bef3a7838cc60120dec4.png)
+
+Vamos começar o processo pelo arquivo App.js. Ele contém o componente principal do aplicativo, onde implementamos a lógica do contador e definimos os botões de controle.
+
+Código de App.js:
+
+![image](https://github.com/user-attachments/assets/068a96ed-2e4e-4989-8eab-f7a5a6b3f7c4)
+
+No código, formamos o nosso componente App, que é uma função JavaScript.
+
+*   `useState`: Usado para gerenciar o estado `contador`, permitindo-nos aumentar ou diminuir o valor com as funções `aumentarContador` e `diminuirContador`.
+*   `aumentarContador` e `diminuirContador`: Funções que alteram o valor de `contador`. Essas funções são associadas aos botões para que cada clique altere o estado e, assim, re-renderize a contagem.
+*   `return` com JSX: Define a estrutura do componente que será exibida no navegador, com um `<h1>` para mostrar o contador e botões para controlá-lo.
+
+Em seguida, é hora de mexer no arquivo index.js. Ele é o ponto de entrada do aplicativo e usa o `ReactDOM` para renderizar o componente `App` na página.
+
+Código de index.js:
+
+![image](https://github.com/user-attachments/assets/c41d5e14-b2d5-478c-b343-989efd9e8db3)
+
+*   `ReactDOM.render`: Faz a renderização inicial do componente `App` dentro da div com o ID `root` que normalmente fica no `index.html` do projeto. Esse é o ponto de partida do aplicativo React.
+
+Por fim, vamos adicionar estilização à nossa aplicação no arquivo index.css. Aqui, estilizamos o componente `App` para centralizá-lo na tela e definir estilos básicos para os botões.
+
+Códigos de index.css:
+
+![image](https://github.com/user-attachments/assets/d1c87da6-0ef2-49e5-9887-703c4299c3fd)
+
+*   `html, body` e `#root`: Definimos o layout de toda a página como `flex`, centralizando o componente `App` vertical e horizontalmente.
+
+![image](https://github.com/user-attachments/assets/0004221e-044d-494a-a26b-3b924bfb9092)
+
+*   `.App`: Define uma borda, padding e sombra para o contêiner principal, com o objetivo de estilizar e centralizar o conteúdo.
+
+![image](https://github.com/user-attachments/assets/7426cf3b-eb54-480b-9bb1-1c0bcc9811f3)
+
+*   `button`: Estiliza os botões com cores, sombras e uma leve animação para melhorar a aparência e a experiência de uso.
