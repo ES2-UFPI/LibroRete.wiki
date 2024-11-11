@@ -91,6 +91,8 @@ Desse modo, caso o front faça uma requisição ao back, não ocorrerá uma falh
 
 
 # Django
+Vídeos tutoriais: 
+
 # 1. Entendendo o ambiente de desenvolvimento
 
 ### 1.1 - backend/project_name/core:
