@@ -296,14 +296,14 @@ python manage.py createsuperuser
 
 - Acesse a interface administrativa do Django em http://127.0.0.1:8000/admin/.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/7f35f8ff-ae11-4626-bc1e-4c5e0fd32858/image.png)
+![image](https://github.com/user-attachments/assets/caf77a24-8d2f-4da5-a67d-e635ad281281)
 
 ### 5.4 Acessando o Painel Administrativo
 
 - Faça login com o super usuário que você criou. Você verá uma tela inicial contendo os modelos registrados, incluindo `User`.
 - Inicialmente, a lista de usuários estará vazia, mas você pode adicionar novos usuários clicando na opção "Add" em "Users".
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/8a406812-1e60-42f4-a481-343e92d278d0/d79222a4-b2fe-44e4-9852-77324bffd6d6.png)
+![image](https://github.com/user-attachments/assets/9ad17ad6-b0b7-4c5f-8a04-61f8ae6cc38c)
 
 # 6. Criando um Serializer
 
@@ -411,8 +411,7 @@ python manage.py runserver
 
 - A API pode ser acessada na URL `http://127.0.0.1:8000/api/`, onde a resposta será os dados dos usuários cadastrados.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/355f01f2-494b-4368-90a1-dbe4c427644a/image.png)
-
+![image](https://github.com/user-attachments/assets/df228895-a25e-4157-a5d1-d16aaecdddd3)
 
 
 
