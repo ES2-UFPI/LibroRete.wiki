@@ -89,7 +89,329 @@ Desse modo, caso o front faça uma requisição ao back, não ocorrerá uma falh
 
 
 # Django
+# 1. Entendendo o ambiente de desenvolvimento
 
+### 1.1 - backend/project_name/core:
+
+- Essa pasta representa o diretório principal do projeto Django. Ele contém a configuração do projeto em si. Como os arquivos:
+    - `__init__.py`: Indica que essa pasta é um pacote Python.
+    - `asgi.py`: Configura a interface ASGI para o Django, permitindo que ele lide com conexões assíncronas.
+    - `settings.py`: Como mencionado, contém as configurações globais do projeto.
+    - `urls.py`: Define as URLs principais do projeto, incluindo as rotas para as aplicações.
+    - `wsgi.py`: Configura a interface WSGI, necessária para servir o projeto em produção com servidores como Gunicorn ou uWSGI.
+
+### 1.2 - [manage.py](http://manage.py/):
+
+- Esse arquivo é um utilitário de linha de comando que permite interagir com o projeto Django. Ele é criado automaticamente quando você inicia um novo projeto Django.
+- Com ele é possível executar vários comandos, como:
+    - `startapp <nome_do_app>`: Para criar uma nova aplicação Django.
+    - `runserver`: Para iniciar o servidor de desenvolvimento.
+    - `migrate`: Para aplicar migrações do banco de dados.
+    - `createsuperuser`: Para criar um usuário administrador.
+
+```python
+python manage.py startapp api_rest
+```
+
+### 1.3 - [settings.py](http://settings.py/):
+
+- Um dos principais arquivos de configuração de um projeto Django. Ele está localizado dentro da pasta do projeto (`backend/project_name/core`), e define todas as configurações globais do projeto Django, como configurações de banco de dados, autenticação, apps instalados, e configurações de middleware.
+- Ele permite definir configurações, como:
+    - `INSTALLED_APPS`: Lista de apps que o Django deve carregar para o projeto.
+    - `DATABASES`: Configuração do banco de dados.
+    - `TEMPLATES`: Configuração dos templates do Django.
+    - `DEBUG`: Ativa ou desativa o modo de depuração.
+
+### 1.4 - requirements.txt:
+
+- Esse arquivo lista todas as dependências do projeto, ou seja, os pacotes e bibliotecas de Python necessários para que o projeto funcione corretamente. Facilitando a instalação das dependências.
+
+```python
+pip install -r requirements.txt
+```
+
+# 2. Criando um projeto Django
+
+### 2.1 - Criar um novo app:
+
+- No diretório `project_name` dentro de `backend`, execute o seguinte comando para criar um novo app chamado `api_rest`:
+
+```python
+python manage.py startapp api_rest
+```
+
+- Isso criará uma nova pasta chamada `api_rest` contendo a estrutura básica para o seu app Django.
+
+### 2.2 - Registrar o Novo App:
+
+- Abra o arquivo `settings.py` (localizado em `backend/project_name/core/settings.py`) e adicione `api_rest` à lista de apps instalados. Esse passo informa ao Django para incluir o novo app no projeto:
+
+```python
+INSTALLED_APPS = [
+    # Seus apps
+    'api_rest',  # Registra o novo app de API
+]
+```
+
+# 3. Configurando Banco de Dados, Aplicativos e Middleware
+
+### 3.1 Configuração do Banco de Dados
+
+- Modificamos o banco de dados padrão `sqlite3` do Django para MySQL, que será utilizado neste projeto. Abaixo está a configuração de acesso ao banco de dados:
+    
+    ```python
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.mysql',
+            'NAME': 'escola',
+            'USER': 'root',
+            'PASSWORD': 'root',
+            'HOST': 'localhost',
+            'PORT': '3306',
+        }
+    }
+    ```
+    
+
+### 3.2 Configuração dos Aplicativos Instalados
+
+- No arquivo `settings.py`, na seção `INSTALLED_APPS`, adicionamos os aplicativos necessários para o projeto, incluindo o Django REST framework e o middleware de CORS:
+
+```python
+INSTALLED_APPS = [
+    # Apps padrão do Django
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+
+    # Apps de terceiros
+    'rest_framework',
+    'corsheaders',
+
+    # App do projeto
+    'api_rest',
+]
+```
+
+### 3.3 Configuração de Middleware
+
+- No mesmo arquivo `settings.py`, adicionamos o middleware do `corsheaders` para gerenciar as permissões de origem cruzada (CORS), permitindo que nossa aplicação seja acessada por domínios externos específicos:
+
+```python
+MIDDLEWARE = [
+    # Middlewares padrão do Django
+    'django.middleware.security.SecurityMiddleware',
+    'django.contrib.sessions.middleware.SessionMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    'django.middleware.csrf.CsrfViewMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
+    'django.contrib.messages.middleware.MessageMiddleware',
+    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+
+    # Middleware do CORS
+    'corsheaders.middleware.CorsMiddleware',
+]
+```
+
+### 3.4 Configuração de Permissões CORS
+
+- No final do arquivo `settings.py`, especificamos os endereços permitidos para acessar a aplicação. Esses endereços foram definidos anteriormente nos containers Docker:
+
+```python
+CORS_ALLOW_ORIGINS = [
+    'http://localhost:8000',
+    'http://localhost:3000',
+    'http://localhost:3306',
+]
+```
+
+# 4. Acessando o BD e Criando Models
+
+### 4.1 Definindo o Modelo
+
+- No arquivo `models.py` dentro do app `api_rest`, criamos uma tabela simples chamada `User` como exemplo. Esse modelo define as propriedades de cada usuário:
+    
+    ```python
+    # api_rest/models.py
+    
+    from django.db import models
+    
+    class User(models.Model):
+        user_nickname = models.CharField(primary_key=True, max_length=100, default='')
+        user_name = models.CharField(max_length=50, default='')
+        user_email = models.EmailField(default='')
+        user_age = models.IntegerField(default=0)
+    
+        def __str__(self):
+            return f'Nickname: {self.user_nickname} | E-mail: {self.user_email}'
+    ```
+    
+
+### 4.2 Aplicando Migrações
+
+- Para criar a tabela `User` no banco de dados, execute os seguintes comandos no terminal para gerar e aplicar as migrações:
+
+```python
+python manage.py makemigrations
+python manage.py migrate
+```
+
+# 5. Criando um Super usuário
+
+### 5.1 Registrando o Modelo no Django Admin
+
+- No arquivo `admin.py` dentro do app `api_rest`, registramos a classe `User` no painel de administração do Django. Isso permite que o modelo `User` seja gerenciado através da interface de administração.
+
+```python
+# api_rest/admin.py
+
+from .models import User
+from django.contrib import admin
+
+admin.site.register(User)
+```
+
+### 5.2 Criando o Super usuário
+
+- No terminal, execute o comando abaixo para criar um super usuário, que permitirá acessar o painel administrativo do Django:
+
+```python
+python manage.py createsuperuser
+```
+
+- Siga as instruções no terminal para definir um nome de usuário, e-mail e senha para o super usuário.
+
+### 5.3 Executando o Servidor de Desenvolvimento
+
+- Após criar o super usuário, inicie o servidor de desenvolvimento para acessar o painel de administração:
+
+```python
+	python manage.py runserver
+```
+
+- Acesse a interface administrativa do Django em http://127.0.0.1:8000/admin/.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/7f35f8ff-ae11-4626-bc1e-4c5e0fd32858/image.png)
+
+### 5.4 Acessando o Painel Administrativo
+
+- Faça login com o super usuário que você criou. Você verá uma tela inicial contendo os modelos registrados, incluindo `User`.
+- Inicialmente, a lista de usuários estará vazia, mas você pode adicionar novos usuários clicando na opção "Add" em "Users".
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/8a406812-1e60-42f4-a481-343e92d278d0/d79222a4-b2fe-44e4-9852-77324bffd6d6.png)
+
+# 6. Criando um Serializer
+
+### 6.1 Criando o Arquivo `serializers.py`
+
+- Na pasta `api_rest`, criamos um novo arquivo chamado `serializers.py` para definir os serializers que serão usados para a conversão entre os objetos de modelos e dados JSON.
+
+### 6.2 Definindo o Serializer para o Modelo `User`
+
+- Dentro do arquivo `serializers.py`, criamos a classe `UserSerializer`, que será responsável por serializar o modelo `User`. A classe herda de `serializers.ModelSerializer` para permitir a conversão automática entre o modelo e o formato JSON.
+
+```python
+# api_rest/serializers.py
+
+from rest_framework import serializers
+from .models import User
+
+class UserSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = User
+        fields = '__all__'
+```
+
+- A classe `Meta` dentro do `UserSerializer` define o modelo a ser usado (`User`) e os campos a serem incluídos na serialização. O valor `'__all__'` indica que todos os campos do modelo serão serializados.
+
+### 6.3 Utilizando o Serializer
+
+- Este serializer pode agora ser usado nas views para converter instâncias do modelo `User` para JSON e vice-versa, facilitando a criação de APIs baseadas em Django Rest Framework.
+
+# 7. Criando uma View
+
+### 7.1 Definindo a View no Arquivo `views.py`
+
+- No arquivo `views.py` dentro do projeto, definimos as funções que serão responsáveis por acessar e retornar os dados do banco de dados.
+
+Exemplo de código para uma função que retorna todos os usuários cadastrados:
+
+```python
+# api_rest/views.py
+
+from django.shortcuts import render
+from django.http import HttpResponse, JsonResponse
+
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from rest_framework import status
+
+from .models import User
+from .serializers import UserSerializer
+
+import json
+
+@api_view(['GET'])
+def get_users(request):
+    if request.method == 'GET':
+        users = User.objects.all()
+        serializer = UserSerializer(users, many=True)
+        return Response(serializer.data)
+    
+    return Response(status=status.HTTP_400_BAD_REQUEST)
+```
+
+- A função `get_users` usa o decorator `@api_view` para definir que ela aceita apenas requisições `GET`. Ela busca todos os usuários do banco de dados e os retorna como dados serializados.
+
+### 7.2 Configurando as URLs no Projeto
+
+- Para que a view possa ser acessada pelo front-end, é necessário configurar as URLs no arquivo `urls.py` do projeto, adicionando o caminho para as URLs da API.
+
+```python
+# backend/projetc_name/core/urls.py
+
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('api/', include('api_rest.urls'), name='api_rest_urls'),
+]
+```
+
+### 7.3 Definindo as URLs no App `api_rest`
+
+- Em seguida, criamos o arquivo `urls.py` dentro da pasta `api_rest`, onde definimos as URLs específicas que darão acesso às funções da API.
+
+```python
+# api_rest/urls.py
+
+from django.contrib import admin
+from django.urls import path, include
+
+from . import views
+
+urlpatterns = [
+    path('', views.get_users, name='get_all_users'),
+]
+```
+
+### 7.4 Rodando o Servidor
+
+- Após configurar as URLs, rodamos o servidor de desenvolvimento para acessar a resposta da função.
+
+```python
+python manage.py runserver
+```
+
+- A API pode ser acessada na URL `http://127.0.0.1:8000/api/`, onde a resposta será os dados dos usuários cadastrados.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/355f01f2-494b-4368-90a1-dbe4c427644a/image.png)
+
+aa
 
 
 
