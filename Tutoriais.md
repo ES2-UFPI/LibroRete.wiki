@@ -411,8 +411,6 @@ python manage.py runserver
 
 ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/e13f7303-5eb6-4626-9a05-9271eccd5341/355f01f2-494b-4368-90a1-dbe4c427644a/image.png)
 
-aa
-
 
 
 
