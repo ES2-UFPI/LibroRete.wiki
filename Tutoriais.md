@@ -91,7 +91,7 @@ Desse modo, caso o front faça uma requisição ao back, não ocorrerá uma falh
 
 
 # Django
-Vídeos tutoriais: 
+Vídeos tutoriais: [video1](https://www.youtube.com/watch?v=9OqxtJmVt24)
 
 # 1. Entendendo o ambiente de desenvolvimento
 
