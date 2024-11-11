@@ -45,7 +45,9 @@ Siga os passos abaixo para configurar o ambiente
   DB_PASSWORD=xxx
 ```
 4. Com um terminal aberto dentro do diretório, insira o comando: ```docker compose up --build``` <br>
-  &nbsp;&nbsp;&nbsp;&nbsp; Este comando irá utilizar os dockfiles para assim, criar os containers.</p>
+  &nbsp;&nbsp;&nbsp;&nbsp; Este comando irá utilizar os dockfiles para assim, criar os containers.</p><br>
+
+Vídeo sobre como criar os containers: <a href="https://drive.google.com/file/d/1uMN_X4uGg4doSjvFEUxxpD7ldfFc02Xv/view?usp=sharing">video</a>
 
 <h3>Acessar a Aplicação - FrontEnd</h3>
 
