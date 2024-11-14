@@ -13,7 +13,7 @@ Grupo MMYL e uma soluções:
 ## Histórico de revisões deste documento
 | Data       | Versão | Descrição       | Ator           |
 |------------|--------|-----------------|----------------|
-| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Ator x         |
+| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Guilherme Mancini         |
 | --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
 | --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
 
@@ -33,9 +33,9 @@ Grupo MMYL e uma soluções:
 
 | Papel                    | Nome                 |
 |--------------------------|----------------------|
-| Desenvolvedor e Avaliador | Guilherme Barroso   |
-| Desenvolvedor e Avaliador | Laila Lopes         |
-| Desenvolvedor e Avaliador | Maria Leite         |
+| Desenvolvedor e Avaliador | Guilherme Mancini   |
+| Desenvolvedor e Avaliador | Laila Texeira         |
+| Desenvolvedor e Avaliador | Maria Eduarda         |
 | Desenvolvedor e Avaliador | Ygor Morais         |
 
 ## História Planejada do Sprint
@@ -59,9 +59,9 @@ Grupo MMYL e uma soluções:
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Barroso  |                                                 |           |
-| Laila Lopes        |                                                 |           |
-| Maria Leite        |                                                 |           |
+| Guilherme Mancini  |                                                 |           |
+| Laila Texeira        |                                                 |           |
+| Maria Eduarda        |                                                 |           |
 | Ygor Morais        |                                                 |           |
 
 ## Sprint Review
