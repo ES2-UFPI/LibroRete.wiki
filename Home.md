@@ -58,13 +58,21 @@ Grupo MMYL e uma soluções:
 ## Sprint Review
 
 ### Planejado
-- **Sistema de Quiz**: Receber e exibir para o usuário um conjunto de perguntas e respostas recebidas de um backend;
-- **Sistema de Quiz**: Enviar as alternativas escolhidas por um usuário para o backend e receber informações sobre a resposta e ganhos de pontos e recursos;
-- **Sistema de Experiência**: O progresso de um usuário deve adquirir Experiência ao acertar perguntas de um Quiz;
-- **Sistema de Experiência**: O usuário deve receber um feedback quando a experiência subir um nível;
-- **Sistema de Gold**: O progresso de um usuário deve receber recursos (Gold) ao acertar perguntas de um Quiz;
-- **Sistema de Gold**: O usuário deve ser capaz de gastar pontos de gold de acordo com as regras do sistema;
-- **Interface de Usuário**: O usuário deve receber feedbacks e informações ao realizar as ações planejadas.
+1. **Gestão de Perfil:**
+   - **Configurar Estrutura do Perfil:** Definir o modelo de dados do perfil, incluindo nome, foto, biografia, listas de livros e seguidores/seguidos.
+   - **API do Perfil:** Criar endpoints para exibir e editar o perfil.
+   - **Interface de Edição do Perfil:** Desenvolver página para visualização e edição do perfil, incluindo upload de foto.
+   - **Seguir/Deixar de Seguir:** Implementar lógica para seguir/desseguir usuários e atualizar contagem de seguidores.
+   - **Biografia e Preferências de Leitura:** Armazenar e exibir biografia e preferências de leitura do usuário.
+   - **Listas de Livros no Perfil:** Criar estrutura para armazenar listas de livros e interface para gerenciar essas listas.
+
+2. **Gestão de Lista de Livros:**
+   - **API de Livros:** Criar endpoints para adicionar, editar, visualizar e excluir livros.
+   - **Interface de Edição de Livros:** Formulário para adicionar/editar livros e exibir detalhes atualizados.
+   - **Avaliação de Livros:** Estrutura para armazenar avaliações e interface para exibir classificações.
+   - **Visualizar Listas de Livros:** Lógica para agrupar livros em listas (favoritos, lidos, etc.) e interface para visualização.
+   - **Pesquisa e Filtro de Livros:** Lógica para buscar e filtrar livros por título, autor ou gênero e interface com campo de pesquisa.
+
 
 ### Implementado
 - Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
