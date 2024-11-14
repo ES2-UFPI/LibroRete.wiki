@@ -13,8 +13,8 @@ Grupo MMYL e uma soluções:
 ## Histórico de revisões deste documento
 | Data       | Versão | Descrição       | Ator           |
 |------------|--------|-----------------|----------------|
-| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Ator 0         |
-| --/--/---- | 0.0    | Sprint X: XXXXXXXXXXXX     | Ator 0         |
-| --/--/---- | 0.0    | Sprint X: XXXXXXXXXXXX     | Ator 0         |
+| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Ator x         |
+| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
+| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
 
 
