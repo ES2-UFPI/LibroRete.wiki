@@ -14,8 +14,8 @@ Grupo MMYL e uma soluções:
 | Data       | Versão | Descrição       | Ator           |
 |------------|--------|-----------------|----------------|
 | 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Guilherme Mancini         |
-| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
-| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X         |
+| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X                    |
+| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X                    |
 
 # 1ª Iteração
 
@@ -27,7 +27,7 @@ Grupo MMYL e uma soluções:
 | Data de Término    | XX/11/2024       |
 | Total de Pontos    |                  |
 | Duração            | 14 dias          |
-| Líder              | xxxx             |
+| Líder              | Guilherme Mancini|
 
 ## Papéis
 
