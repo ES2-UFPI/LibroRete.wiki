@@ -27,16 +27,16 @@ Grupo MMYL e uma soluções:
 | Data de Término    | XX/11/2024       |
 | Total de Pontos    |                  |
 | Duração            | 14 dias          |
-| Líder              | Guilherme Mancini|
+| Líder              | [Guilherme Mancini](https://github.com/mancinidsb)|
 
 ## Papéis
 
 | Papel                    | Nome                 |
 |--------------------------|----------------------|
-| Desenvolvedor e Avaliador | Guilherme Mancini   |
-| Desenvolvedor e Avaliador | Laila Texeira         |
-| Desenvolvedor e Avaliador | Maria Eduarda         |
-| Desenvolvedor e Avaliador | Ygor Morais         |
+| Desenvolvedor e Avaliador | [Guilherme Mancini](https://github.com/mancinidsb)   |
+| Desenvolvedor e Avaliador | [Laila Texeira](https://github.com/lailatl)         |
+| Desenvolvedor e Avaliador | [Maria Eduarda](https://github.com/3-du4rd4)         |
+| Desenvolvedor e Avaliador | [Ygor Morais](https://github.com/ygormorais7)        |
 
 ## História Planejada do Sprint
 | Casos de Uso              | Tarefa                              | Pontos | Issues | Responsável | Finalizada |
