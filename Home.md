@@ -13,7 +13,7 @@ Grupo MMYL e uma soluções:
 ## Histórico de revisões deste documento
 | Data       | Versão | Descrição       | Ator           |
 |------------|--------|-----------------|----------------|
-| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Guilherme Mancini         |
+| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | [Guilherme Mancini](https://github.com/mancinidsb)         |
 | --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X                    |
 | --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X                    |
 
