@@ -39,22 +39,30 @@ Grupo MMYL e uma soluções:
 | Desenvolvedor e Avaliador | Ygor Morais         |
 
 ## História Planejada do Sprint
-| Casos de Uso             | Tarefa                       | Issues                   | Pontos | Responsável                    | Finalizada |
-|--------------------------|------------------------------|--------------------------|--------|--------------------------------|------------|
-| Sistema de Quiz          |  |                           |       |  | ✔️          |
-| Sistema de Experiência   |  |                 |      |      | ✔️          |
-| Sistema de Experiência   |  |                  |       |  | ✔️          |
-| Sistema de Gold          |  |                   |      |                          | ✔️          |
-| Sistema de Gold          |  |                 |      |         | ✔️          |
+| Casos de Uso              | Tarefa                              | Issues | Pontos | Responsável | Finalizada |
+|---------------------------|-------------------------------------|--------|--------|-------------|------------|
+| Gestão de Perfil          | Configurar Estrutura do Perfil      |        |        |             |            |
+| Gestão de Perfil          | API do Perfil                       |        |        |             |            |
+| Gestão de Perfil          | Interface de Edição do Perfil       |        |        |             |            |
+| Gestão de Perfil          | Seguir/Deixar de Seguir             |        |        |             |            |
+| Gestão de Perfil          | Biografia e Preferências de Leitura |        |        |             |            |
+| Gestão de Perfil          | Listas de Livros no Perfil          |        |        |             |            |
+| Gestão de Lista de Livros | API de Livros                       |        |        |             |            |
+| Gestão de Lista de Livros | Interface de Edição de Livros       |        |        |             |            |
+| Gestão de Lista de Livros | Avaliação de Livros                 |        |        |             |            |
+| Gestão de Lista de Livros | Visualizar Listas de Livros         |        |        |             |            |
+| Gestão de Lista de Livros | Pesquisa e Filtro de Livros         |        |        |             |            |
+
 
 
 ## Avaliação do Desempenho
 
-| Membro          | Desempenho                                      | Avaliação |
-|-----------------|-------------------------------------------------|-----------|
-| Carlos Daniel   | Executou com êxito as atividades propostas.     | 1.0       |
-| Daniel Dantas   | Executou com êxito as atividades propostas.     | 1.0       |
-| Estevam Amorim  | Executou com êxito as atividades propostas.     | 1.0       |
+| Membro             | Desempenho                                      | Avaliação |
+|--------------------|-------------------------------------------------|-----------|
+| Guilherme Barroso  |                                                 |           |
+| Laila Lopes        |                                                 |           |
+| Maria Leite        |                                                 |           |
+| Ygor Morais        |                                                 |           |
 
 ## Sprint Review
 
