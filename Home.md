@@ -11,10 +11,10 @@ Grupo MMYL e uma soluções:
 # Plano de Iterações
 
 ## Histórico de revisões deste documento
-| Header 1       | Header 2       | Header 3       |
-| -------------- | -------------- | -------------- |
-| Row 1, Cell 1  | Row 1, Cell 2  | Row 1, Cell 3  |
-| Row 2, Cell 1  | Row 2, Cell 2  | Row 2, Cell 3  |
-| Row 3, Cell 1  | Row 3, Cell 2  | Row 3, Cell 3  |
+| Data       | Versão | Descrição       | Ator           |
+|------------|--------|-----------------|----------------|
+| 13/11/2024 | 0.1    | Sprint 1: Planejamento     | Ator 0         |
+| --/--/---- | 0.0    | Sprint X: XXXXXXXXXXXX     | Ator 0         |
+| --/--/---- | 0.0    | Sprint X: XXXXXXXXXXXX     | Ator 0         |
 
-| Row 3, Cell 1  | Row 3, Cell 2  | Row 3, Cell 3  |
+
