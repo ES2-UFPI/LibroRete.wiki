@@ -25,28 +25,28 @@ Grupo MMYL e uma soluções:
 |--------------------|------------------|
 | Data de Início     | 14/11/2024       |
 | Data de Término    | XX/11/2024       |
-| Total de Pontos    |                |
+| Total de Pontos    |                  |
 | Duração            | 14 dias          |
-| Líder              | xxxx |
+| Líder              | xxxx             |
 
 ## Papéis
 
-| Papel                    | Nome             |
-|--------------------------|------------------|
+| Papel                    | Nome                 |
+|--------------------------|----------------------|
 | Desenvolvedor e Avaliador | Guilherme Barroso   |
-| Desenvolvedor e Avaliador | Laila Lopes   |
-| Desenvolvedor e Avaliador | Maria Leite  |
-| Desenvolvedor e Avaliador | Ygor Morais  |
+| Desenvolvedor e Avaliador | Laila Lopes         |
+| Desenvolvedor e Avaliador | Maria Leite         |
+| Desenvolvedor e Avaliador | Ygor Morais         |
 
 ## História Planejada do Sprint
+| Casos de Uso             | Tarefa                       | Issues                   | Pontos | Responsável                    | Finalizada |
+|--------------------------|------------------------------|--------------------------|--------|--------------------------------|------------|
+| Sistema de Quiz          |  |                           |       |  | ✔️          |
+| Sistema de Experiência   |  |                 |      |      | ✔️          |
+| Sistema de Experiência   |  |                  |       |  | ✔️          |
+| Sistema de Gold          |  |                   |      |                          | ✔️          |
+| Sistema de Gold          |  |                 |      |         | ✔️          |
 
-| Casos de Uso           | Tarefa                   | Issues             | Pontos | Responsável               | Finalizada |
-|------------------------|--------------------------|--------------------|--------|---------------------------|------------|
-| Sistema de Quiz        | Resposta de Quiz         | [#1](#), [#7](#), [#15](#), [#19](#) | 7      | Daniel (Backend), Estevam (Backend), Carlos (Frontend) | Sim        |
-| Sistema de Experiência | Ganho de pontos de experiência | [#2](#), [#8](#) | 3      | Daniel (Backend), Estevam (Backend), Carlos (Frontend) | Sim        |
-| Sistema de Experiência | Progressão de níveis     | [#3](#), [#9](#)   | 3      | Daniel (Backend), Estevam (Backend), Carlos (Frontend) | Sim        |
-| Sistema de Gold        | Ganho de gold            | [#10](#)           | 2      | Estevam (Backend), Carlos (Frontend) | Sim        |
-| Sistema de Gold        | Uso de gold              | [#4](#), [#5](#)   | 4      | Daniel (Backend), Estevam (Backend) | Sim        |
 
 ## Avaliação do Desempenho
 
