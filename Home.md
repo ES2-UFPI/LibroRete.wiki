@@ -23,19 +23,20 @@ Grupo MMYL e uma soluções:
 
 | Descrição          | Valor            |
 |--------------------|------------------|
-| Data de Início     | 09/12/2020       |
-| Data de Término    | 23/12/2020       |
-| Total de Pontos    | 19               |
+| Data de Início     | 14/11/2024       |
+| Data de Término    | XX/11/2024       |
+| Total de Pontos    |                |
 | Duração            | 14 dias          |
-| Líder              | [Estevam Amorim](#) |
+| Líder              | xxxx |
 
 ## Papéis
 
 | Papel                    | Nome             |
 |--------------------------|------------------|
-| Desenvolvedor e Avaliador | Carlos Daniel   |
-| Desenvolvedor e Avaliador | Daniel Dantas   |
-| Desenvolvedor e Avaliador | Estevam Amorim  |
+| Desenvolvedor e Avaliador | Guilherme Barroso   |
+| Desenvolvedor e Avaliador | Laila Lopes   |
+| Desenvolvedor e Avaliador | Maria Leite  |
+| Desenvolvedor e Avaliador | Ygor Morais  |
 
 ## História Planejada do Sprint
 
@@ -75,5 +76,4 @@ Grupo MMYL e uma soluções:
 
 
 ### Implementado
-- Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
