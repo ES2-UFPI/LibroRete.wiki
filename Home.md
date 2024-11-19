@@ -43,10 +43,10 @@ Grupo MMYL e uma soluções:
 | Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
 |Visualização de perfil  | Configurar Banco de dados <br>para comportar o perfil      |[#5](https://github.com/ES2-UFPI/LibroRete/issues/5) |3       |[Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
-|Visualização de perfil  | Criar protótipo para a tela de perfil      |[#11](https://github.com/ES2-UFPI/LibroRete/issues/11) |1       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Criar protótipo para a tela de perfil      |[#11](https://github.com/ES2-UFPI/LibroRete/issues/11) |1       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Implementar a tela para perfil      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |4       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) |5       | |<ul><li>[ ] Não</li></ul>|
-|Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |5       | |<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | |<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  | Criar interface para a aba <br>Lista      |[#7](https://github.com/ES2-UFPI/LibroRete/issues/7) |5       | |<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  | Criar relacionamentos com a <br>entidade "Lista" no banco de dados      |[#8](https://github.com/ES2-UFPI/LibroRete/issues/8) |5       | |<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |5       | |<ul><li>[ ] Não</li></ul>|
