@@ -42,7 +42,7 @@ Grupo MMYL e uma soluções:
 ## História Planejada do Sprint
 | Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Visualização de perfil  | Configurar Banco de dados <br>para comportar o perfil      |[#5](https://github.com/ES2-UFPI/LibroRete/issues/5) |3       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Configurar Banco de dados <br>para comportar o perfil      |[#5](https://github.com/ES2-UFPI/LibroRete/issues/5) |3       |[Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Criar tela para perfil      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |4       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) |5       | |<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |5       | |<ul><li>[ ] Não</li></ul>|
