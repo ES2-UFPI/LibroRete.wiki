@@ -44,13 +44,16 @@ Grupo MMYL e uma soluções:
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
 |Visualização de perfil  | Configurar Banco de dados <br>para comportar o perfil      |[#5](https://github.com/ES2-UFPI/LibroRete/issues/5) |3       |[Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Criar protótipo para a tela de perfil      |[#11](https://github.com/ES2-UFPI/LibroRete/issues/11) |1       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
-|Visualização de perfil  | Implementar a tela <br>idealizada no protótipo      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |8       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de perfil  | Utilizar API para mostrar<br> informações na tela de perfil      |[#13](https://github.com/ES2-UFPI/LibroRete/issues/13) |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) | 4      | |<ul><li>[ ] Não</li></ul>|
-|Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | |<ul><li>[ ] Não</li></ul>|
-|Visualização das listas<br> de livros  | Criar interface para a aba <br>Lista      |[#7](https://github.com/ES2-UFPI/LibroRete/issues/7) | 6      | |<ul><li>[ ] Não</li></ul>|
-|Visualização das listas<br> de livros  | Criar relacionamentos com a <br>entidade "Lista" no banco de dados      |[#8](https://github.com/ES2-UFPI/LibroRete/issues/8) |2       | |<ul><li>[ ] Não</li></ul>|
-|Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Implementar a tela <br>idealizada no protótipo      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |8       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
+|Visualização de perfil  | Utilizar API para mostrar<br> informações na tela de perfil      |[#13](https://github.com/ES2-UFPI/LibroRete/issues/13) |   3    |[Eduarda](https://github.com/3-du4rd4) |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Configurar uma API padrão <br>para comportar perfil |[#14](https://github.com/ES2-UFPI/LibroRete/issues/14) | 1      |[Laila](https://github.com/lailatl) |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) | 4      |[Laila](https://github.com/lailatl) |<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
+|Visualização das listas<br> de livros  | Criar protótipo para a aba "Lista"      |[#20](https://github.com/ES2-UFPI/LibroRete/issues/20) |       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  | Implementar a tela para <br>a aba "Lista" idealizada<br> no protótipo      |[#21](https://github.com/ES2-UFPI/LibroRete/issues/21) |       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  |Utilizar API para mostrar<br> informações sobre "Lista"<br> na tela de perfil      |[#7](https://github.com/ES2-UFPI/LibroRete/issues/7) |       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  | Criar relacionamentos com a <br>entidade "Lista" no banco de dados      |[#8](https://github.com/ES2-UFPI/LibroRete/issues/8) |3       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
+|Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |4       |[Ygor](https://github.com/ygormorais7) |<ul><li>[ ] Não</li></ul>|
 
 
 <!--
