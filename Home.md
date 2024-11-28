@@ -84,26 +84,48 @@ Grupo MMYL e uma soluções:
 | Maria Eduarda      | Executou parcialmente as atividades (3/6)       |   0.875   |
 | Ygor Morais        | Não executou as atividades propostas (0/1)      |   0.375 |
 
-<!--
+
 ## Sprint Review
 
 ### Planejado
-1. **Gestão de Perfil:**
-   - **Configurar Estrutura do Perfil:** Definir o modelo de dados do perfil, incluindo nome, foto, biografia, listas de livros e seguidores/seguidos.
-   - **API do Perfil:** Criar endpoints para exibir e editar o perfil.
-   - **Interface de Edição do Perfil:** Desenvolver página para visualização e edição do perfil, incluindo upload de foto.
-   - **Seguir/Deixar de Seguir:** Implementar lógica para seguir/desseguir usuários e atualizar contagem de seguidores.
-   - **Biografia e Preferências de Leitura:** Armazenar e exibir biografia e preferências de leitura do usuário.
-   - **Listas de Livros no Perfil:** Criar estrutura para armazenar listas de livros e interface para gerenciar essas listas.
+Foi planejado nesta sprint a visualização do perfil em que o usuário vai poder ver seu perfil, que possui uma bio, username(@), nome e interesses
+Para alcançar este objetivo as seguintes atividades foram criadas:
+- Configurar Banco de dados para comportar o perfil
+- Criar protótipo para a tela de perfil
+- Implementar a tela idealizada no protótipo
+- Utilizar API para mostrar informações na tela de perfil
+- Configurar uma API padrão para comportar perfil
+- Criar end point para pegar dados do perfil
 
-2. **Gestão de Lista de Livros:**
-   - **API de Livros:** Criar endpoints para adicionar, editar, visualizar e excluir livros.
-   - **Interface de Edição de Livros:** Formulário para adicionar/editar livros e exibir detalhes atualizados.
-   - **Avaliação de Livros:** Estrutura para armazenar avaliações e interface para exibir classificações.
-   - **Visualizar Listas de Livros:** Lógica para agrupar livros em listas (favoritos, lidos, etc.) e interface para visualização.
-   - **Pesquisa e Filtro de Livros:** Lógica para buscar e filtrar livros por título, autor ou gênero e interface com campo de pesquisa.
-
+Juntamente com visualização do perfil, também foi planejado a visualização das listas de livro. Que ao ser implementada, o usuário vai poder ver suas listas criadas, os livros inseridos, a quantidade de livros de cada lista e a sua descrição. As seguintes atividades foram propostas:
+- Criar entidade "Lista" no
+banco de dados
+- Criar protótipo para a aba "Lista"
+- Implementar a tela para
+a aba "Lista" idealizada
+no protótipo
+- Utilizar API para mostrar
+informações sobre "Lista"
+na tela de perfil
+- Criar relacionamentos com a
+entidade "Lista" no banco de dados
+- Criar API para pegar informações
+da Lista no banco de dados
+- Criar procedures com SQL para
+auxiliar pesquisa de Lista
 
 ### Implementado
+- Todas as atividades foram concluídas
 
--->
+## Sprint Retrospective
+### Problemas
+- Falta de conhecimento de alguns integrantes;
+- Definição das atividades no seu inicio ficaram genéricas;
+- Storypoints não foram bem definidas no inicio da sprint;
+- Alguns bugs ao rodar a aplicação;
+
+### Soluções
+- Estudos sobre o framework utilizado;
+- Definir e especificar melhor os itens do backlog;
+- Definir os storypoints logo após a definição das atividades;
+- Buscar entender e corrigir os erros de execução;
