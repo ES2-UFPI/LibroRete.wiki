@@ -79,10 +79,10 @@ Grupo MMYL e uma soluções:
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1 (0.2+0.2+0.2+0.2+0.2)   |
-| Laila Texeira      | Executou todas as atividades propostas (2/2)    |    1 (0.5+0.5) |
-| Maria Eduarda      | Executou parcialmente as atividades (3/6)       |   1 ()  |
-| Ygor Morais        | Não executou as atividades propostas (0/1)      |   1 |
+| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1 (0.2+0.2+0.2+0.2+0.2)  -> 1.125 |
+| Laila Texeira      | Executou todas as atividades propostas (2/2)    |    1 (0.5+0.5) -> 1.125 |
+| Maria Eduarda      | Executou parcialmente as atividades (3/6)       |   1 (0.166+0.166+0.166+~~0.166+0.166+0.166~~) -> 0.625 |
+| Ygor Morais        | Executou as atividades propostas (2/2)      |   1 (0.5+0.5) -> 1.125|
 
 
 ## Sprint Review
