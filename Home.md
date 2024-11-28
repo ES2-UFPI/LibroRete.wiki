@@ -45,7 +45,7 @@ Grupo MMYL e uma soluções:
 |Visualização de perfil  | Configurar Banco de dados <br>para comportar o perfil      |[#5](https://github.com/ES2-UFPI/LibroRete/issues/5) |3       |[Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Criar protótipo para a tela de perfil      |[#11](https://github.com/ES2-UFPI/LibroRete/issues/11) |1       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Implementar a tela <br>idealizada no protótipo      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |8       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
-|Visualização de perfil  | Utilizar API para mostrar<br> informações na tela de perfil      |[#13](https://github.com/ES2-UFPI/LibroRete/issues/13) |   3    |[Eduarda](https://github.com/3-du4rd4) |<ul><li>[ ] Não</li></ul>|
+|Visualização de perfil  | Utilizar API para mostrar<br> informações na tela de perfil      |[#13](https://github.com/ES2-UFPI/LibroRete/issues/13) |   3    |[Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Configurar uma API padrão <br>para comportar perfil |[[#14](https://github.com/ES2-UFPI/LibroRete/issues/14), [#30](https://github.com/ES2-UFPI/LibroRete/issues/30)]  | 2      |[[Laila](https://github.com/lailatl), [Ygor](https://github.com/ygormorais7) e [Mancini](https://github.com/mancinidsb)] |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) | 4      |[Laila](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
@@ -79,10 +79,10 @@ Grupo MMYL e uma soluções:
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1.1 |
-| Laila Texeira      | Executou todas as atividades propostas (2/2)    |  1.1 |
-| Maria Eduarda      | Executou parcialmente as atividades (4/6)       |  0.7 |
-| Ygor Morais        | Executou as atividades propostas (2/2)      |   1.1|
+| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1 |
+| Laila Texeira      | Executou todas as atividades propostas (2/2)    |  1 |
+| Maria Eduarda      | Executou parcialmente as atividades (6/6)       |  1 |
+| Ygor Morais        | Executou as atividades propostas (2/2)      |   1|
 
 
 ## Sprint Review
@@ -115,10 +115,7 @@ da Lista no banco de dados
 auxiliar pesquisa de Lista
 
 ### Não Implementado
-- Utilizar API para mostrar
-informações sobre "Lista"
-na tela de perfil
-- Utilizar API para mostrar informações na tela de perfil
+Todas as atividades foram realizadas.
 
 ## Sprint Retrospective
 ### Problemas
