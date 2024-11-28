@@ -114,8 +114,11 @@ da Lista no banco de dados
 - Criar procedures com SQL para
 auxiliar pesquisa de Lista
 
-### Implementado
-- Todas as atividades foram concluídas
+### Não Implementado
+- Utilizar API para mostrar
+informações sobre "Lista"
+na tela de perfil
+- Utilizar API para mostrar informações na tela de perfil
 
 ## Sprint Retrospective
 ### Problemas
