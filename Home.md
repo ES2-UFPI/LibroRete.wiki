@@ -24,8 +24,8 @@ Grupo MMYL e uma soluções:
 | Descrição          | Valor            |
 |--------------------|------------------|
 | Data de Início     | 14/11/2024       |
-| Data de Término    | XX/11/2024       |
-| Total de Pontos    |                  |
+| Data de Término    | 28/11/2024       |
+| Total de Pontos    |       37           |
 | Duração            | 14 dias          |
 | Líder              | [Guilherme Mancini](https://github.com/mancinidsb)|
 
@@ -46,7 +46,7 @@ Grupo MMYL e uma soluções:
 |Visualização de perfil  | Criar protótipo para a tela de perfil      |[#11](https://github.com/ES2-UFPI/LibroRete/issues/11) |1       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Implementar a tela <br>idealizada no protótipo      |[#3](https://github.com/ES2-UFPI/LibroRete/issues/3) |8       | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Utilizar API para mostrar<br> informações na tela de perfil      |[#13](https://github.com/ES2-UFPI/LibroRete/issues/13) |   3    |[Eduarda](https://github.com/3-du4rd4) |<ul><li>[ ] Não</li></ul>|
-|Visualização de perfil  | Configurar uma API padrão <br>para comportar perfil |[#14](https://github.com/ES2-UFPI/LibroRete/issues/14) | 1      |[Laila](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
+|Visualização de perfil  | Configurar uma API padrão <br>para comportar perfil |[[#14](https://github.com/ES2-UFPI/LibroRete/issues/14), [#30](https://github.com/ES2-UFPI/LibroRete/issues/30)]  | 2      |[[Laila](https://github.com/lailatl), [Ygor](https://github.com/ygormorais7) e [Mancini](https://github.com/mancinidsb)] |<ul><li>[x] Sim</li></ul>|
 |Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) | 4      |[Laila](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  | Criar protótipo para a aba "Lista"      |[#20](https://github.com/ES2-UFPI/LibroRete/issues/20) | 1      | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
