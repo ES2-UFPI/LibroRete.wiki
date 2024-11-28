@@ -50,7 +50,7 @@ Grupo MMYL e uma soluções:
 |Visualização de perfil  | Criar end point para pegar <br>dados do perfil      |[#4](https://github.com/ES2-UFPI/LibroRete/issues/4) | 4      |[Laila](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  | Criar entidade "Lista" no<br> banco de dados    |[#6](https://github.com/ES2-UFPI/LibroRete/issues/6) |1       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  | Criar protótipo para a aba "Lista"      |[#20](https://github.com/ES2-UFPI/LibroRete/issues/20) | 1      | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
-|Visualização das listas<br> de livros  | Implementar a tela para <br>a aba "Lista" idealizada<br> no protótipo      |[#21](https://github.com/ES2-UFPI/LibroRete/issues/21) |     3  | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros  | Implementar a tela para <br>a aba "Lista" idealizada<br> no protótipo      |[#21](https://github.com/ES2-UFPI/LibroRete/issues/21) |     3  | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros  |Utilizar API para mostrar<br> informações sobre "Lista"<br> na tela de perfil      |[#7](https://github.com/ES2-UFPI/LibroRete/issues/7) |    2   | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  | Criar relacionamentos com a <br>entidade "Lista" no banco de dados      |[#8](https://github.com/ES2-UFPI/LibroRete/issues/8) |3       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |4       |[Ygor](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
@@ -79,10 +79,10 @@ Grupo MMYL e uma soluções:
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1.125 |
-| Laila Texeira      | Executou todas as atividades propostas (2/2)    |  1.125 |
-| Maria Eduarda      | Executou parcialmente as atividades (3/6)       |  0.625 |
-| Ygor Morais        | Executou as atividades propostas (2/2)      |   1.125|
+| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1.1 |
+| Laila Texeira      | Executou todas as atividades propostas (2/2)    |  1.1 |
+| Maria Eduarda      | Executou parcialmente as atividades (4/6)       |  0.7 |
+| Ygor Morais        | Executou as atividades propostas (2/2)      |   1.1|
 
 
 ## Sprint Review
