@@ -53,7 +53,7 @@ Grupo MMYL e uma soluções:
 |Visualização das listas<br> de livros  | Implementar a tela para <br>a aba "Lista" idealizada<br> no protótipo      |[#21](https://github.com/ES2-UFPI/LibroRete/issues/21) |     3  | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  |Utilizar API para mostrar<br> informações sobre "Lista"<br> na tela de perfil      |[#7](https://github.com/ES2-UFPI/LibroRete/issues/7) |    2   | [Eduarda](https://github.com/3-du4rd4)|<ul><li>[ ] Não</li></ul>|
 |Visualização das listas<br> de livros  | Criar relacionamentos com a <br>entidade "Lista" no banco de dados      |[#8](https://github.com/ES2-UFPI/LibroRete/issues/8) |3       | [Mancini](https://github.com/mancinidsb)|<ul><li>[x] Sim</li></ul>|
-|Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |4       |[Ygor](https://github.com/ygormorais7) |<ul><li>[ ] Não</li></ul>|
+|Visualização das listas<br> de livros | Criar API para pegar informações<br> da Lista no banco de dados      |[#9](https://github.com/ES2-UFPI/LibroRete/issues/9) |4       |[Ygor](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
 |Visualização das listas<br> de livros | Criar procedures com SQL para <br>auxiliar pesquisa de Lista      |[#27](https://github.com/ES2-UFPI/LibroRete/issues/27) |2       |[Mancini](https://github.com/mancini) |<ul><li>[x] Sim</li></ul>|
 
 
@@ -79,10 +79,10 @@ Grupo MMYL e uma soluções:
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  | Executou todas as atividades propostas   (4/4)  |   1.375    |
-| Laila Texeira      | Executou todas as atividades propostas (2/2)    |    1.375  |
-| Maria Eduarda      | Executou parcialmente as atividades (3/6)       |   0.875   |
-| Ygor Morais        | Não executou as atividades propostas (0/1)      |   0.375 |
+| Guilherme Mancini  | Executou todas as atividades propostas   (5/5)  |   1 (0.2+0.2+0.2+0.2+0.2)   |
+| Laila Texeira      | Executou todas as atividades propostas (2/2)    |    1 (0.5+0.5) |
+| Maria Eduarda      | Executou parcialmente as atividades (3/6)       |   1 ()  |
+| Ygor Morais        | Não executou as atividades propostas (0/1)      |   1 |
 
 
 ## Sprint Review
@@ -123,9 +123,11 @@ auxiliar pesquisa de Lista
 - Definição das atividades no seu inicio ficaram genéricas;
 - Storypoints não foram bem definidas no inicio da sprint;
 - Alguns bugs ao rodar a aplicação;
+- Poucas pessoas no frontend, resultando em gargalos na entrega;
 
 ### Soluções
 - Estudos sobre o framework utilizado;
 - Definir e especificar melhor os itens do backlog;
 - Definir os storypoints logo após a definição das atividades;
 - Buscar entender e corrigir os erros de execução;
+- Separar as issues do frontend com mais integrantes;
