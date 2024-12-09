@@ -162,23 +162,25 @@ Todas as atividades foram realizadas.
 |Recomendação de livros  | Criar endpoint para retornar lista de livros recomendados com base no algoritmo        | |       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação de livros  | Criar seção de recomendações na página do Feed                                         | |       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação de livros  | Utilizar API para mostrar lista de livros recomendados                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Implementar testes dos componentes da seção de recomendações                           | |       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post    | Criar tabela no banco de dados para armazenar posts                                    | |       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post    | Criar endpoint para listar posts                                                       | |       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post    | Implementar uma seção no Feed para exibir posts                                        | |       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post    | Implementar uma seção no Perfil para exibir posts                                      | |       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post    | Utilizar API para mostrar posts na tela de Feed e de Perfil                            | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Implementar testes dos componentes da seção de posts no Feed                           | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Implementar testes dos componentes da seção de posts no Perfil                         | |       | |<ul><li>[ ] Não</li></ul>|
 |Criação de post         | Implementar tela de formulário de criação de post                                      | |       | |<ul><li>[ ] Não</li></ul>|
 |Criação de post         | Criar endpoint para receber os dados do formulário e salvar no banco                   | |       | |<ul><li>[ ] Não</li></ul>|
 |Criação de post         | Utilizar API para enviar dados do formulário de criação de post                        | |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post         | Implementar testes dos componentes do formulário de criação de post                    | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Implementar lógica de pesquisa no backend para livros                                  | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Criar endpoint para filtrar livros por título, autor ou gênero                         | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Criar endpoint para listar livros resultantes da busca                                 | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Utilizar API para enviar filtros de busca de livros                                    | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros         | Utilizar API para mostrar os livros resultantes da busca                               | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Implementar testes dos componentes da Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
 
 ## Avaliação do Desempenho
 
