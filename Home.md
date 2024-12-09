@@ -131,3 +131,71 @@ Todas as atividades foram realizadas.
 - Definir os storypoints logo após a definição das atividades;
 - Buscar entender e corrigir os erros de execução;
 - Separar as issues do frontend com mais integrantes;
+
+# 2ª Iteração
+
+## Informações do Sprint
+
+| Descrição          | Valor            |
+|--------------------|------------------|
+| Data de Início     | 10/12/2024       |
+| Data de Término    | 24/12/2024       |
+| Total de Pontos    |                  |
+| Duração            | 14 dias          |
+| Líder              | [Maria Eduarda Mendes](https://github.com/3-du4rd4)|
+
+## Papéis
+
+| Papel                    | Nome                 |
+|--------------------------|----------------------|
+| Desenvolvedor e Avaliador | [Guilherme Mancini](https://github.com/mancinidsb)   |
+| Desenvolvedor e Avaliador | [Laila Texeira](https://github.com/lailatl)         |
+| Desenvolvedor e Avaliador | [Maria Eduarda](https://github.com/3-du4rd4)         |
+| Desenvolvedor e Avaliador | [Ygor Morais](https://github.com/ygormorais7)        |
+
+
+## História Planejada do Sprint
+| Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
+|:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
+|Recomendação de livros  | Implementar registro de interações do usuário                                          | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Criar tabela no banco de dados para armazenar preferências                             | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Desenvolver lógica inicial para recomendar livros com base em categorias similares     | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Implementar cálculo de similaridade entre livros                                       | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Criar endpoint para retornar lista de livros recomendados com base no algoritmo        | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Criar seção de recomendações na página do Feed                                         | |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação de livros  | Utilizar API para mostrar lista de livros recomendados                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Criar tabela no banco de dados para armazenar posts                                    | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Criar endpoint para listar posts                                                       | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Implementar uma seção no Feed para exibir posts                                        | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Implementar uma seção no Perfil para exibir posts                                      | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post    | Utilizar API para mostrar posts na tela de Feed e de Perfil                            | |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post         | Implementar tela de formulário de criação de post                                      | |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post         | Criar endpoint para receber os dados do formulário e salvar no banco                   | |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post         | Utilizar API para enviar dados do formulário de criação de post                        | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Implementar lógica de pesquisa no backend para livros                                  | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar endpoint para filtrar livros por título, autor ou gênero                         | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar endpoint para listar livros resultantes da busca                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Utilizar API para enviar filtros de busca de livros                                    | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Utilizar API para mostrar os livros resultantes da busca                               | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros         | Criar interface com barra de busca na Tela de Pesquisa                                 | |       | |<ul><li>[ ] Não</li></ul>|
+
+## Avaliação do Desempenho
+
+| Membro             | Desempenho                                      | Avaliação |
+|--------------------|-------------------------------------------------|-----------|
+| Guilherme Mancini  |                                                 |           |
+| Laila Texeira      |                                                 |           |
+| Maria Eduarda      |                                                 |           |
+| Ygor Morais        |                                                 |           |
+
+
+## Sprint Review
+
+### Planejado
+
+### Não Implementado
+
+## Sprint Retrospective
