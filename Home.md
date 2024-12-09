@@ -157,8 +157,6 @@ Todas as atividades foram realizadas.
 ## História Planejada do Sprint
 | Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Recomendação de livros  | Implementar registro de interações do usuário                                          | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação de livros  | Criar tabela no banco de dados para armazenar preferências                             | |       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação de livros  | Desenvolver lógica inicial para recomendar livros com base em categorias similares     | |       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação de livros  | Implementar cálculo de similaridade entre livros                                       | |       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação de livros  | Criar endpoint para retornar lista de livros recomendados com base no algoritmo        | |       | |<ul><li>[ ] Não</li></ul>|
