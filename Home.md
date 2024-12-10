@@ -157,30 +157,30 @@ Todas as atividades foram realizadas.
 ## História Planejada do Sprint
 | Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Visualização de Feed        | Implementar estrutura inicial da tela de Feed                              | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de Feed        | Implementar endpoint para listar posts no Feed                             | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de Feed        | Utilizar API para exibir os posts no Feed                                  | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Criar tabelas ou campos para armazenar interações do usuário               | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Criar endpoints para registro das interações                               | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Utilizar a API para enviar as interações do usuário                        | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Implementar a conversão de interações em preferências personalizadas       | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Criar endpoints para listar as recomendações                               | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Implementar seção de recomendação na Tela de Feed                          | |       | |<ul><li>[ ] Não</li></ul>|
-|Recomendação personalizada  | Utilizar a API para mostrar as recomendações personalizadas                | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Criar tabela no banco de dados para armazenar posts                        | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Criar endpoint para listar posts                                           | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Implementar uma seção no Perfil para exibir posts                          | |       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Utilizar API para mostrar post na tela de Perfil                           | |       | |<ul><li>[ ] Não</li></ul>|
-|Criação de post             | Implementar tela de formulário de criação de post                          | |       | |<ul><li>[ ] Não</li></ul>|
-|Criação de post             | Criar endpoint para receber os dados do formulário e salvar no banco       | |       | |<ul><li>[ ] Não</li></ul>|
-|Criação de post             | Utilizar API para enviar dados do formulário de criação de post            | |       | |<ul><li>[ ] Não</li></ul>| 
-|Busca de livros             | Criar interface da Tela de Pesquisa                                        | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Implementar lógica de pesquisa no backend para livros                      | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Criar endpoint para filtrar livros por título, autor ou gênero             | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Utilizar API para busca de livros com filtros                              | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de usuários           | Implementar lógica de pesquisa no backend para usuários                    | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de usuários           | Criar endpoint para filtrar usuários por nome                              | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de usuários           | Utilizar API para busca de usuários                                        | |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Feed        | Implementar estrutura inicial da tela de Feed                              |[#37](https://github.com/ES2-UFPI/LibroRete/issues/37) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Feed        | Implementar endpoint para listar posts no Feed                             |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Feed        | Utilizar API para exibir os posts no Feed                                  |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Criar tabelas ou campos para armazenar interações do usuário               |[#40](https://github.com/ES2-UFPI/LibroRete/issues/40) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Criar endpoints para registro das interações                               |[#41](https://github.com/ES2-UFPI/LibroRete/issues/41) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Utilizar a API para enviar as interações do usuário                        |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Implementar a conversão de interações em preferências personalizadas       |[#43](https://github.com/ES2-UFPI/LibroRete/issues/43) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Criar endpoints para listar as recomendações                               |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Implementar seção de recomendação na Tela de Feed                          |[#45](https://github.com/ES2-UFPI/LibroRete/issues/45) |       | |<ul><li>[ ] Não</li></ul>|
+|Recomendação personalizada  | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post        | Criar tabela no banco de dados para armazenar posts                        |[#47](https://github.com/ES2-UFPI/LibroRete/issues/47) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post        | Criar endpoint para listar posts                                           |[#48](https://github.com/ES2-UFPI/LibroRete/issues/48) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post        | Implementar uma seção no Perfil para exibir posts                          |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post        | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post             | Implementar tela de formulário de criação de post                          |[#51](https://github.com/ES2-UFPI/LibroRete/issues/51) |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post             | Criar endpoint para receber os dados do formulário e salvar no banco       |[#52](https://github.com/ES2-UFPI/LibroRete/issues/52) |       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post             | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |       | |<ul><li>[ ] Não</li></ul>| 
+|Busca de livros             | Criar interface da Tela de Pesquisa                                        |[#54](https://github.com/ES2-UFPI/LibroRete/issues/54) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros             | Implementar lógica de pesquisa para livros                                 |[#55](https://github.com/ES2-UFPI/LibroRete/issues/55) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros             | Criar endpoint para buscar livros por título, autor ou gênero              |[#56](https://github.com/ES2-UFPI/LibroRete/issues/56) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros             | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de usuários           | Implementar lógica de busca de usuários                                    |[#58](https://github.com/ES2-UFPI/LibroRete/issues/58) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de usuários           | Criar endpoint para buscar usuários                                        |[#59](https://github.com/ES2-UFPI/LibroRete/issues/59) |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de usuários           | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |       | |<ul><li>[ ] Não</li></ul>|
 
 
 ## Avaliação do Desempenho
