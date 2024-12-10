@@ -177,13 +177,10 @@ Todas as atividades foram realizadas.
 |Busca de livros             | Criar interface da Tela de Pesquisa                                        | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros             | Implementar lógica de pesquisa no backend para livros                      | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de livros             | Criar endpoint para filtrar livros por título, autor ou gênero             | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Criar endpoint para listar livros resultantes da busca                     | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Utilizar API para enviar filtros de busca de livros                        | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Utilizar API para mostrar os livros resultantes da busca                   | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros             | Utilizar API para busca de livros com filtros                              | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de usuários           | Implementar lógica de pesquisa no backend para usuários                    | |       | |<ul><li>[ ] Não</li></ul>|
 |Busca de usuários           | Criar endpoint para filtrar usuários por nome                              | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de usuários           | Criar endpoint para listar usuários resultantes da busca                   | |       | |<ul><li>[ ] Não</li></ul>|
-|Busca de usuários           | Utilizar API para mostrar os usuários resultantes da busca                 | |       | |<ul><li>[ ] Não</li></ul>|
+|Busca de usuários           | Utilizar API para busca de usuários                                        | |       | |<ul><li>[ ] Não</li></ul>|
 
 
 ## Avaliação do Desempenho
