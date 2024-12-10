@@ -160,6 +160,7 @@ Todas as atividades foram realizadas.
 |Visualização de Feed        | Implementar estrutura inicial da tela de Feed                              |[#37](https://github.com/ES2-UFPI/LibroRete/issues/37) |3       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de Feed        | Implementar endpoint para listar posts no Feed                             |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de Feed        | Utilizar API para exibir os posts no Feed                                  |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |3       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Feed        | Criar tabela no banco de dados para armazenar posts para o feed                       |[#47](https://github.com/ES2-UFPI/LibroRete/issues/47) |2       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Criar tabelas ou campos para armazenar interações do usuário               |[#40](https://github.com/ES2-UFPI/LibroRete/issues/40) |2       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Criar endpoints para registro das interações                               |[#41](https://github.com/ES2-UFPI/LibroRete/issues/41) |4       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Utilizar a API para enviar as interações do usuário                        |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |3       | |<ul><li>[ ] Não</li></ul>|
@@ -167,7 +168,6 @@ Todas as atividades foram realizadas.
 |Recomendação personalizada  | Criar endpoints para listar as recomendações                               |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |4       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Implementar seção de recomendação na Tela de Feed                          |[#45](https://github.com/ES2-UFPI/LibroRete/issues/45) |3       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Criar tabela no banco de dados para armazenar posts                        |[#47](https://github.com/ES2-UFPI/LibroRete/issues/47) |2       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post        | Criar endpoint para listar posts                                           |[#48](https://github.com/ES2-UFPI/LibroRete/issues/48) |4       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post        | Implementar uma seção no Perfil para exibir posts                          |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |3       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post        | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | |<ul><li>[ ] Não</li></ul>|
