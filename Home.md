@@ -157,7 +157,7 @@ Todas as atividades foram realizadas.
 ## História Planejada do Sprint
 | Backlog Item | Atividade         | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Visualização de Feed        | Implementar estrutura inicial da tela de Feed                              |[#37](https://github.com/ES2-UFPI/LibroRete/issues/37) |3       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Feed        | Implementar estrutura inicial da tela de Feed                              |[#37](https://github.com/ES2-UFPI/LibroRete/issues/37) |3       | |<ul><li>[x] Sim</li></ul>|
 |Visualização de Feed        | Implementar endpoint para listar posts no Feed                             |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de Feed        | Utilizar API para exibir os posts no Feed                                  |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |3       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de Feed        | Criar tabela no banco de dados para armazenar posts                       |[#47](https://github.com/ES2-UFPI/LibroRete/issues/47) |2       | |<ul><li>[ ] Não</li></ul>|
