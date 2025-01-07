@@ -187,15 +187,32 @@ Todas as atividades foram realizadas.
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  |                                                 |           |
-| Laila Texeira      |                                                 |           |
-| Maria Eduarda      |                                                 |           |
-| Ygor Morais        |                                                 |           |
+| Guilherme Mancini  |Contribuiu ativamente para o avanço da sprint.   |     1     |
+| Laila Texeira      |Contribuiu ativamente para o avanço da sprint.   |     1     |
+| Maria Eduarda      |Contribuiu ativamente para o avanço da sprint.   |     1     |
+| Ygor Morais        |Contribuiu ativamente para o avanço da sprint.   |     1     |
 
 
 ## Sprint Review
 
 ### Planejado
+
+Foi planejado nesta sprint a implementação da funcionalidade de **visualização do feed**, onde o usuário poderá ver os posts de outros usuários de forma dinâmica e interativa. Para alcançar este objetivo, as seguintes atividades foram criadas:
+
+- Criar estrutura inicial da tela de feed
+- Implementar e utilizar endpoint para listar posts no feed
+- Criar tabela e relacionamentos no banco de dados para comportar os posts
+
+Além da visualização do feed, foi planejada também a implementação de **recomendações** personalizadas para o usuário, com base nas suas interações e preferências. Com isso, o usuário poderá visualizar livros e perfis recomendados. As seguintes atividades foram propostas:
+
+- Implementar seção de recomendações no feed
+- Criar tabelas para armazenar interações do usuário
+- Implementar e utilizar endpoints para registro das interações do usuário e listagem das recomendações
+- Implementar lógica para converter interações em recomendações personalizadas
+
+Essas funcionalidades irão proporcionar uma experiência mais dinâmica e personalizada aos usuários, permitindo uma maior interação e descoberta de conteúdos dentro da plataforma.
+
+
 
 ### Não Implementado
 
