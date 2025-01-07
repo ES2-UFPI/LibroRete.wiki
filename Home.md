@@ -221,3 +221,12 @@ Todas as atividades foram realizadas.
 ### Soluções
 - Alinhar e priorizar melhor as funcionalidades
 - Ajustar o planejamento de APIs e endpoints
+
+## Uso de Testes
+
+| Integrante      | Descrição do Teste      | Issue Relacionada      |
+|---------------|---------------|---------------|
+| [Guilherme Mancini](https://github.com/mancinidsb) | Linha 1, C2   | Linha 1, C3   |
+| [Laila Texeira](https://github.com/lailatl)        | Testar o comportamento da API ao listar posts   | [#48](https://github.com/ES2-UFPI/LibroRete/issues/48   |
+| [Maria Eduarda](https://github.com/3-du4rd4)       | Verificar o funcionamento adequado dos componentes de criação de post durante a interação com a API   | [#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |
+| [Ygor Morais](https://github.com/ygormorais7)      | Validar o comportamento da API em diferentes cenários de criação de posts  | [#52](https://github.com/ES2-UFPI/LibroRete/issues/52)   |
