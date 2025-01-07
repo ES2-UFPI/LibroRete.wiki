@@ -197,13 +197,27 @@ Todas as atividades foram realizadas.
 
 ### Planejado
 
-- Visualização de Feed
-- Recomendação Personalizada
-- Criação de Post
-- Visualização de Post no Perfil
-- Busca de livros
-- Busca de usuários
+- Implementação da Visualização de Feed
+- Criação do Sistema de Recomendação Personalizada
+- Desenvolvimento da Funcionalidade de Criação de Posts
+- Exibição de Posts no Perfil do Usuário
+- Implementação da Busca de Livros 
+- Implementação da Busca de Usuários 
 
 ### Não Implementado
 
+- Implementação e uso de endpoints para visualização de posts no feed
+- Conclusão do sistema de recomendação personalizada e implementação e uso de seus endpoints
+- Tela e utilização de endpoint para visualizar posts no perfil
+- Utilização do endpoint de criação de post
+- Utilização dos endpoints de busca de usuário e de livro
+
 ## Sprint Retrospective
+
+### Problemas
+- Atraso na criação de APIs e endpoints
+- Bugs a serem corrigidos no decorrer da sprint
+
+### Soluções
+- Alinhar e priorizar melhor as funcionalidades
+- Ajustar o planejamento de APIs e endpoints
