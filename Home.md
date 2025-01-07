@@ -140,7 +140,7 @@ Todas as atividades foram realizadas.
 |--------------------|------------------|
 | Data de Início     | 10/12/2024       |
 | Data de Término    | 24/12/2024       |
-| Total de Pontos    |                  |
+| Total de Pontos    | 84               |
 | Duração            | 14 dias          |
 | Líder              | [Maria Eduarda Mendes](https://github.com/3-du4rd4)|
 
