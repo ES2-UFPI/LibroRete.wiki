@@ -149,7 +149,7 @@ Todas as atividades foram realizadas.
 | Papel                    | Nome                 |
 |--------------------------|----------------------|
 | Desenvolvedor e Avaliador | [Guilherme Mancini](https://github.com/mancinidsb)   |
-| Desenvolvedor e Avaliador | [Laila Texeira](https://github.com/lailatl)         |
+| Desenvolvedor e Avaliador | [Laila Texeira](https://github.com/lailatl)          |
 | Desenvolvedor e Avaliador | [Maria Eduarda](https://github.com/3-du4rd4)         |
 | Desenvolvedor e Avaliador | [Ygor Morais](https://github.com/ygormorais7)        |
 
@@ -168,15 +168,15 @@ Todas as atividades foram realizadas.
 |Recomendação personalizada  | Criar endpoints para listar as recomendações                               |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |4       | |<ul><li>[ ] Não</li></ul>|
 |Recomendação personalizada  | Implementar seção de recomendação na Tela de Feed                          |[#45](https://github.com/ES2-UFPI/LibroRete/issues/45) |3       |[Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 |Recomendação personalizada  | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
-|Visualização de post        | Criar endpoint para listar posts                                           |[#48](https://github.com/ES2-UFPI/LibroRete/issues/48) |4       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de post        | Criar endpoint para listar posts                                           |[#48](https://github.com/ES2-UFPI/LibroRete/issues/48) |4       |[Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
 |Visualização de post        | Implementar uma seção no Perfil para exibir posts                          |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |3       | |<ul><li>[ ] Não</li></ul>|
 |Visualização de post        | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | |<ul><li>[ ] Não</li></ul>|
 |Criação de post             | Implementar tela de formulário de criação de post                          |[#51](https://github.com/ES2-UFPI/LibroRete/issues/51) |3       |[Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Criação de post             | Criar endpoint para receber os dados do formulário e salvar no banco       |[#52](https://github.com/ES2-UFPI/LibroRete/issues/52) |4       | |<ul><li>[ ] Não</li></ul>|
+|Criação de post             | Criar endpoint para receber os dados do formulário e salvar no banco       |[#52](https://github.com/ES2-UFPI/LibroRete/issues/52) |4       |[Ygor Morais](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
 |Criação de post             | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | |<ul><li>[ ] Não</li></ul>| 
-|Busca de livros             | Criar interface da Tela de Pesquisa                                        |[#54](https://github.com/ES2-UFPI/LibroRete/issues/54) |2       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Implementar lógica de pesquisa para livros                                 |[#55](https://github.com/ES2-UFPI/LibroRete/issues/55) |4       | |<ul><li>[ ] Não</li></ul>|
-|Busca de livros             | Criar endpoint para buscar livros por título, autor ou gênero              |[#56](https://github.com/ES2-UFPI/LibroRete/issues/56) |4       | |<ul><li>[ ] Não</li></ul>|
+|Busca de livros             | Criar interface da Tela de Pesquisa                                        |[#54](https://github.com/ES2-UFPI/LibroRete/issues/54) |2       |[Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Busca de livros             | Implementar lógica de pesquisa para livros                                 |[#55](https://github.com/ES2-UFPI/LibroRete/issues/55) |4       |[Ygor Morais](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
+|Busca de livros             | Criar endpoint para buscar livros por título, autor ou gênero              |[#56](https://github.com/ES2-UFPI/LibroRete/issues/56) |4       |[Ygor Morais](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
 |Busca de livros             | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3       | |<ul><li>[ ] Não</li></ul>|
 |Busca de usuários           | Implementar lógica de busca de usuários                                    |[#58](https://github.com/ES2-UFPI/LibroRete/issues/58) |4       |[Ygor Morais](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
 |Busca de usuários           | Criar endpoint para buscar usuários                                        |[#59](https://github.com/ES2-UFPI/LibroRete/issues/59) |4       |[Ygor Morais](https://github.com/ygormorais7) |<ul><li>[x] Sim</li></ul>|
@@ -197,22 +197,12 @@ Todas as atividades foram realizadas.
 
 ### Planejado
 
-Foi planejado nesta sprint a implementação da funcionalidade de **visualização do feed**, onde o usuário poderá ver os posts de outros usuários de forma dinâmica e interativa. Para alcançar este objetivo, as seguintes atividades foram criadas:
-
-- Criar estrutura inicial da tela de feed
-- Implementar e utilizar endpoint para listar posts no feed
-- Criar tabela e relacionamentos no banco de dados para comportar os posts
-
-Além da visualização do feed, foi planejada também a implementação de **recomendações** personalizadas para o usuário, com base nas suas interações e preferências. Com isso, o usuário poderá visualizar livros e perfis recomendados. As seguintes atividades foram propostas:
-
-- Implementar seção de recomendações no feed
-- Criar tabelas para armazenar interações do usuário
-- Implementar e utilizar endpoints para registro das interações do usuário e listagem das recomendações
-- Implementar lógica para converter interações em recomendações personalizadas
-
-Essas funcionalidades irão proporcionar uma experiência mais dinâmica e personalizada aos usuários, permitindo uma maior interação e descoberta de conteúdos dentro da plataforma.
-
-
+- Visualização de Feed
+- Recomendação Personalizada
+- Criação de Post
+- Visualização de Post no Perfil
+- Busca de livros
+- Busca de usuários
 
 ### Não Implementado
 
