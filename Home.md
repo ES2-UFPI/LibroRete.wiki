@@ -15,7 +15,7 @@ Grupo MMYL e uma soluções:
 |------------|--------|-----------------|----------------|
 | 13/11/2024 | 0.1    | Sprint 1: Planejamento     | [Guilherme Mancini](https://github.com/mancinidsb)         |
 | 07/01/2025 | 0.2    | Sprint 2: Planejamento     | [Maria Eduarda](https://github.com/3-du4rd4)               |
-| --/--/---- | X.X    | Sprint X: XXXXXXXXXXXX     | Ator X                    |
+| 14/01/2025 | 0.3    | Sprint X: Planejamento     | [Ygor Morais](https://github.com/ygormorais7)              |
 
 # 1ª Iteração
 
