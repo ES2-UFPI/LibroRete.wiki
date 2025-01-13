@@ -233,3 +233,47 @@ Todas as atividades foram realizadas.
 | [Laila Texeira](https://github.com/lailatl)        | Testar o comportamento da API ao listar posts   | [#48](https://github.com/ES2-UFPI/LibroRete/issues/48)   |
 | [Maria Eduarda](https://github.com/3-du4rd4)       | Verificar o funcionamento adequado dos componentes de criação de post durante a interação com a API   | [#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |
 | [Ygor Morais](https://github.com/ygormorais7)      | Validar o comportamento da API em diferentes cenários de criação de posts  | [#52](https://github.com/ES2-UFPI/LibroRete/issues/52)   |
+
+# 3ª Iteração
+
+## Informações do Sprint
+
+| Descrição          | Valor            |
+|--------------------|------------------|
+| Data de Início     | 14/01/2025       |
+| Data de Término    | 21/01/2025       |
+| Total de Pontos    | 30               |
+| Duração            | 7 dias           |
+| Líder              | [Ygor Morais](https://github.com/ygormorais7)|
+
+## Papéis
+
+| Papel                    | Nome                 |
+|--------------------------|----------------------|
+| Desenvolvedor e Avaliador | [Guilherme Mancini](https://github.com/mancinidsb)   |
+| Desenvolvedor e Avaliador | [Laila Texeira](https://github.com/lailatl)          |
+| Desenvolvedor e Avaliador | [Maria Eduarda](https://github.com/3-du4rd4)         |
+| Desenvolvedor e Avaliador | [Ygor Morais](https://github.com/ygormorais7)        |
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
+|:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
+|Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | | <ul><li>[ ] Não</li></ul>|
+|Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | | <ul><li>[ ] Não</li></ul>|
+|Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | | <ul><li>[ ] Não</li></ul>|
+|Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | | <ul><li>[ ] Não</li></ul>|
+|Posts     | Concluir sistema de criação de posts com persistência no banco de dados     |[#101](https://github.com/ES2-UFPI/LibroRete/issues/101) |4 | | <ul><li>[ ] Não</li></ul>|
+|Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | | <ul><li>[ ] Não</li></ul>|
+|Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | | <ul><li>[ ] Não</li></ul>|
+
+
+## Avaliação do Desempenho
+
+| Membro             | Desempenho                                      | Avaliação |
+|--------------------|-------------------------------------------------|-----------|
+| Guilherme Mancini  | Pendente avaliação |     -     |
+| Laila Texeira      | Pendente avaliação |     -     |
+| Maria Eduarda      | Pendente avaliação |     -     |
+| Ygor Morais        | Pendente avaliação |     -     |
+
+## Sprint Review
