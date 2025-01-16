@@ -262,6 +262,7 @@ Todas as atividades foram realizadas.
 |Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | | <ul><li>[ ] Não</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | | <ul><li>[ ] Não</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | | <ul><li>[ ] Não</li></ul>|
+|Sugestões | Povoamento do banco de dados                                                |[#106](https://github.com/ES2-UFPI/LibroRete/issues/106) |4 | | <ul><li>[ ] Não</li></ul>|
 |Posts     | Concluir sistema de criação de posts com persistência no banco de dados     |[#101](https://github.com/ES2-UFPI/LibroRete/issues/101) |4 | | <ul><li>[ ] Não</li></ul>|
 |Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | | <ul><li>[ ] Não</li></ul>|
 |Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | | <ul><li>[ ] Não</li></ul>|
