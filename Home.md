@@ -259,14 +259,19 @@ Todas as atividades foram realizadas.
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
 |Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | | <ul><li>[ ] Não</li></ul>|
+|Pesquisa  | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3       | |<ul><li>[ ] Não</li></ul>|
+|Pesquisa  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3       | |<ul><li>[ ] Não</li></ul>|
 |Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | | <ul><li>[ ] Não</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | | <ul><li>[ ] Não</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | | <ul><li>[ ] Não</li></ul>|
 |Sugestões | Povoamento do banco de dados                                                |[#106](https://github.com/ES2-UFPI/LibroRete/issues/106) |4 | | <ul><li>[ ] Não</li></ul>|
+|Sugestões | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
 |Posts     | Concluir sistema de criação de posts com persistência no banco de dados     |[#101](https://github.com/ES2-UFPI/LibroRete/issues/101) |4 | | <ul><li>[ ] Não</li></ul>|
 |Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | | <ul><li>[ ] Não</li></ul>|
 |Posts     | Implementar endpoint para listar posts no Feed                              |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4 | | <ul><li>[ ] Não</li></ul>|
+|Posts     | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | |<ul><li>[ ] Não</li></ul>| 
 |Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | | <ul><li>[ ] Não</li></ul>|
+|Perfil    | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | |<ul><li>[ ] Não</li></ul>|
 
 ## Avaliação do Desempenho
 
