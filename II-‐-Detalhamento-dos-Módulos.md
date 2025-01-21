@@ -55,10 +55,11 @@ Classe Perfil: Armazena informações de perfil do usuário, como biografia e in
 - Padrão de Projeto: Strategy
   - Como Funciona: Este padrão encapsula algoritmos de interação (como curtir, comentar e avaliar) em classes separadas, permitindo alterná-los dinamicamente em tempo de execução.
   - Benefício: Facilita a extensão e manutenção ao adicionar ou modificar tipos de interações sem alterar o código existente, promovendo reutilização e flexibilidade.
-- Classes: PostLikeStrategy, CommentLikeStrategy, CreateCommentStrategy, ReplyCommentStrategy e FollowProfileStrategy.
+- Implementação: PostLikeStrategy, CommentLikeStrategy, CreateCommentStrategy, ReplyCommentStrategy e FollowProfileStrategy, LivroInfoStrategy e GoogleBooksInfoStrategy.
 - Padrão de Projeto: Repository
   - Como Funciona: Este padrão centraliza o acesso aos dados de uma entidade, separando a lógica de persistência da lógica de negócios, usando uma interface para consultar, adicionar, atualizar e remover dados.
   - Benefício: Simplifica a troca de tecnologias de persistência, melhora a testabilidade e organiza melhor o código, mantendo a lógica de dados isolada.
+- Implementação: Dentro do arquivo repository.py dentro de backend/app/api
 - Padrão de Projeto: Facade
   - Como Funciona: Este padrão fornece uma interface simplificada para um conjunto de funcionalidades complexas do backend, permitindo que o frontend interaja com APIs ou serviços sem lidar com a lógica detalhada.
   - Benefício: Reduz a complexidade do código no frontend, centraliza chamadas ao backend e promove maior desacoplamento entre frontend e backend.
