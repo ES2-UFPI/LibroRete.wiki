@@ -1,5 +1,5 @@
 [Visão Geral.pdf](https://github.com/user-attachments/files/17580610/Visao.Geral.pdf)
-[Backlog](https://docs.google.com/spreadsheets/d/1HgfurFbUSnzx8A2lEsExYBGu-LIUX6C8OdB_nfOGl9s/edit?gid=0#gid=0)
+
 A missão da LibroRete é facilitar a conexão entre leitores e tornar a experiência literária mais interativa e social, oferecendo um espaço para posts, resenhas e recomendações, e promovendo a criação de comunidades em torno de livros e temas literários.
 
 Grupo MMYL e uma soluções:
@@ -298,3 +298,6 @@ Todas as atividades foram realizadas.
 | [Laila Teixeira](https://github.com/lailatl)    | Uso de teste para post [#118](https://github.com/ES2-UFPI/LibroRete/issues/118)                                                                | Refatoração de várias views [#112](https://github.com/ES2-UFPI/LibroRete/issues/112)  | Uso do Repository [#137](https://github.com/ES2-UFPI/LibroRete/issues/137)    |
 | [Maria Eduarda](https://github.com/3-du4rd4)     | Testes de componentes do Frontend [#49](https://github.com/ES2-UFPI/LibroRete/issues/49) | Refatoração no componente Post [#117](https://github.com/ES2-UFPI/LibroRete/issues/117)                                                                                    | Uso de Facade para simplificar a chamada ao backend ao longo dos componentes no Frontend      |
 | [Ygor Morais](https://github.com/ygormorais7)      | Uso de testes para a view create_interaction [#111](https://github.com/ES2-UFPI/LibroRete/issues/111)  | Refatoração da view create_interaction [#111](https://github.com/ES2-UFPI/LibroRete/issues/111)                               | Uso de Strategy na view create_interaction [#124](https://github.com/ES2-UFPI/LibroRete/issues/124)|
+
+#### Backlog:
+[Backlog](https://docs.google.com/spreadsheets/d/1HgfurFbUSnzx8A2lEsExYBGu-LIUX6C8OdB_nfOGl9s/edit?gid=0#gid=0)
