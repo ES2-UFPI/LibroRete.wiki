@@ -258,7 +258,7 @@ Todas as atividades foram realizadas.
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | [Maria Eduarda](https://github.com/3-du4rd4) | <ul><li>[] Não</li></ul>|
+|Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | [Maria Eduarda](https://github.com/3-du4rd4) | <ul><li>[x] Sim</li></ul>|
 |Pesquisa  | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3       | |<ul><li>[x] Sim</li></ul>|
 
 |Pesquisa  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3       | |<ul><li>[ ] Não</li></ul>|
