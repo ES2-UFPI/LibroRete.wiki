@@ -289,7 +289,6 @@ Todas as atividades foram realizadas.
 - A falta de tempo e outras atividades dentro e fora da universidade atrapalharam o desenvolvimento do código.
 
 # Uso de testes, refatoração e Design Patterns:
-# Uso de Testes, Refatoração e Design Patterns
 
 | Integrante                                   | Issue com o Teste                                              | Issue com Refatoração                                                                 | Issue com Design Pattern                                                          |
 |---------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
