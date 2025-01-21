@@ -283,14 +283,14 @@ Todas as atividades foram realizadas.
 | Ygor Morais        | Desenvolveu atividades de Backend               |     1     |
 
 ## Sprint Review
-# Overview:
+### Overview:
 - Todas as atividades planejadas foram cumpridas.
 - Algumas funcionalidades não puderam ser implementadas e não entraram para o planejamento por falta de tempo (por exemplo, lista personalizada no perfil do usuário)
 
-# Problemas:
+### Problemas:
 - A falta de tempo e outras atividades dentro e fora da universidade atrapalharam o desenvolvimento do código.
 
-# Uso de testes, refatoração e Design Patterns:
+### Uso de testes, refatoração e Design Patterns:
 
 | Integrante                                   | Issue com o Teste                                              | Issue com Refatoração                                                                 | Issue com Design Pattern                                                          |
 |---------------------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
