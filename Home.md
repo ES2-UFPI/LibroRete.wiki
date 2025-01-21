@@ -258,19 +258,20 @@ Todas as atividades foram realizadas.
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada |
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | [Maria Eduarda](https://github.com/3-du4rd4) | <ul><li>[x] Sim</li></ul>|
-|Pesquisa  | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Pesquisa  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | [Maria Eduarda](https://github.com/3-du4rd4) e [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
-|Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
-|Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
-|Sugestões | Povoamento do banco de dados                                                |[#106](https://github.com/ES2-UFPI/LibroRete/issues/106) |4 | [Guilherme Mancini](https://github.com/mancinidsb) | <ul><li>[x] Sim</li></ul>|
-|Sugestões | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
-|Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Posts     | Implementar endpoint para listar posts no Feed                              |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4 | [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
-|Posts     | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>| 
-|Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Perfil    | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Aba de busca  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | [Maria Eduarda](https://github.com/3-du4rd4) | <ul><li>[x] Sim</li></ul>|
+|Busca de livros  | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Busca de livros    | Fazer comunicação com a API do Google Livros para Listas de Livros               |[#113](https://github.com/ES2-UFPI/LibroRete/issues/113) |3       | [Guilherme Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
+|Busca de usuários  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Visualização de Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | [Maria Eduarda](https://github.com/3-du4rd4) e [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
+|Criação de Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
+|Criação de Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
+|Criação de Sugestões | Povoamento do banco de dados                                                |[#106](https://github.com/ES2-UFPI/LibroRete/issues/106) |4 | [Guilherme Mancini](https://github.com/mancinidsb) |<ul><li>[x] Sim</li></ul>|
+|Criação de Sugestões | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
+|Visualização de Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Visualização de Posts     | Implementar endpoint para listar posts no Feed                              |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4 | [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
+|Visualização de Posts     | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>| 
+|Visualização do Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Visualização do Perfil    | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 
 ## Avaliação do Desempenho
 
