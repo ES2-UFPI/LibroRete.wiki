@@ -1,5 +1,5 @@
 [Visão Geral.pdf](https://github.com/user-attachments/files/17580610/Visao.Geral.pdf)
-{Backlog](https://docs.google.com/spreadsheets/d/1HgfurFbUSnzx8A2lEsExYBGu-LIUX6C8OdB_nfOGl9s/edit?gid=0#gid=0)
+[Backlog](https://docs.google.com/spreadsheets/d/1HgfurFbUSnzx8A2lEsExYBGu-LIUX6C8OdB_nfOGl9s/edit?gid=0#gid=0)
 A missão da LibroRete é facilitar a conexão entre leitores e tornar a experiência literária mais interativa e social, oferecendo um espaço para posts, resenhas e recomendações, e promovendo a criação de comunidades em torno de livros e temas literários.
 
 Grupo MMYL e uma soluções:
