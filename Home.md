@@ -276,9 +276,9 @@ Todas as atividades foram realizadas.
 
 | Membro             | Desempenho                                      | Avaliação |
 |--------------------|-------------------------------------------------|-----------|
-| Guilherme Mancini  | Pendente avaliação                              |     1     |
-| Laila Texeira      | Pendente avaliação                              |     1     |
-| Maria Eduarda      | Pendente avaliação                              |     1     |
-| Ygor Morais        | Pendente avaliação                              |     1     |
+| Guilherme Mancini  | Desenvolveu atividades de de Devops             |     1     |
+| Laila Texeira      | Desenvolveu atividades de Backend e Frontend    |     1     |
+| Maria Eduarda      | Desenvolveu atividades de Frontend              |     1     |
+| Ygor Morais        | Desenvolveu atividades de Backend               |     1     |
 
 ## Sprint Review
