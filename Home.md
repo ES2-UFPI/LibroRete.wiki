@@ -268,7 +268,7 @@ Todas as atividades foram realizadas.
 |Sugestões | Utilizar a API para mostrar as recomendações personalizadas                |[#46](https://github.com/ES2-UFPI/LibroRete/issues/46) |3       | |<ul><li>[ ] Não</li></ul>|
 |Posts     | Utilizar a API para enviar as interações do usuário                         |[#42](https://github.com/ES2-UFPI/LibroRete/issues/42) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 |Posts     | Implementar endpoint para listar posts no Feed                              |[#38](https://github.com/ES2-UFPI/LibroRete/issues/38) |4 | [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
-|Posts     | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | |<ul><li>[ ] Não</li></ul>| 
+|Posts     | Utilizar API para enviar dados do formulário de criação de post            |[#53](https://github.com/ES2-UFPI/LibroRete/issues/53) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>| 
 |Perfil    | Implementar uma seção no Perfil para exibir posts                           |[#49](https://github.com/ES2-UFPI/LibroRete/issues/49) |4 | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 |Perfil    | Utilizar API para mostrar post na tela de Perfil                           |[#50](https://github.com/ES2-UFPI/LibroRete/issues/50) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
 
