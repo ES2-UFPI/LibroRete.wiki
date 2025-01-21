@@ -34,8 +34,8 @@ O módulo **Comunidades** oferece um espaço onde os usuários podem se conectar
 - Funcionalidades: Gerenciar o registro, login, e controle de acesso dos usuários. Pode incluir autenticação via redes sociais como Facebook ou Google para facilitar o processo de login.
 - Importância: Garante que apenas usuários autorizados possam acessar certas funcionalidades ou dados, além de proteger as informações pessoais dos usuários.
 - Padrão de Projeto: Template Method
-Como Funciona: Este padrão define os passos básicos para autenticação, permitindo que métodos específicos (como login por senha ou redes sociais) sejam facilmente adicionados.
-Benefício: Mantém o código organizado e fácil de manter, especialmente com múltiplos métodos de autenticação.
+  - Como Funciona: Este padrão define os passos básicos para autenticação, permitindo que métodos específicos (como login por senha ou redes sociais) sejam facilmente adicionados.
+  - Benefício: Mantém o código organizado e fácil de manter, especialmente com múltiplos métodos de autenticação.
 - Classes:
 Classe Usuário: Contém informações e dados de usuário(ex., roles ou permissões).
 
