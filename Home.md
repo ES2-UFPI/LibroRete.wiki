@@ -282,3 +282,16 @@ Todas as atividades foram realizadas.
 | Ygor Morais        | Desenvolveu atividades de Backend               |     1     |
 
 ## Sprint Review
+# Planejamento:
+- Todas as atividades planejadas foram cumpridas.
+
+# Problemas:
+- A falta de tempo e outras atividades dentro e fora da universidade atrapalharam o desenvolvimento do código.
+
+# Uso de testes, refatoração e Design Patterns:
+| Integrante                                         | Issue com o Teste      | Issue com refatoração       | Issue com Design Pattern
+|---------------                                     |---------------|---------------|
+| [Guilherme Mancini](https://github.com/mancinidsb) |    |  Refatoração na view get_user_list [#131]https://github.com/ES2-UFPI/LibroRete/issues/131  | Uso do Strategy na view get_user_list [#131]https://github.com/ES2-UFPI/LibroRete/issues/131
+| [Laila Texeira](https://github.com/lailatl)        |    |  Refatoração de várias view [112]https://github.com/ES2-UFPI/LibroRete/issues/112  | Uso do Repository [#137]https://github.com/ES2-UFPI/LibroRete/issues/137
+| [Maria Eduarda](https://github.com/3-du4rd4)       |   Testes de componentes do Frontend [#49]https://github.com/ES2-UFPI/LibroRete/issues/49 |  [#] |
+| [Ygor Morais](https://github.com/ygormorais7)      |    |    |
