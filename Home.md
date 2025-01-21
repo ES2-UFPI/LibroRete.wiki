@@ -260,8 +260,8 @@ Todas as atividades foram realizadas.
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
 |Pesquisa  | Concluir implementação barra de pesquisa                                    |[#100](https://github.com/ES2-UFPI/LibroRete/issues/100) |4 | [Maria Eduarda](https://github.com/3-du4rd4) | <ul><li>[x] Sim</li></ul>|
 |Pesquisa  | Utilizar API para busca de livros com filtros                              |[#57](https://github.com/ES2-UFPI/LibroRete/issues/57) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
-|Pesquisa  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3       | |<ul><li>[ ] Não</li></ul>|
-|Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | | <ul><li>[ ] Não</li></ul>|
+|Pesquisa  | Utilizar API para busca de usuários                                        |[#60](https://github.com/ES2-UFPI/LibroRete/issues/60) |3       | [Maria Eduarda](https://github.com/3-du4rd4) |<ul><li>[x] Sim</li></ul>|
+|Feed      | Utilizar API para exibir os posts no Feed                                   |[#39](https://github.com/ES2-UFPI/LibroRete/issues/39) |4 | [Maria Eduarda](https://github.com/3-du4rd4) e [Laila Texeira](https://github.com/lailatl) |<ul><li>[x] Sim</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de livros                     |[#44](https://github.com/ES2-UFPI/LibroRete/issues/44) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
 |Sugestões | Criar e implementar algoritmo de recomendação de usuários                   |[#99](https://github.com/ES2-UFPI/LibroRete/issues/99) |5 | [Ygor Morais](https://github.com/ygormorais7) | <ul><li>[x] Sim</li></ul>|
 |Sugestões | Povoamento do banco de dados                                                |[#106](https://github.com/ES2-UFPI/LibroRete/issues/106) |4 | [Guilherme Mancini](https://github.com/mancinidsb) | <ul><li>[x] Sim</li></ul>|
