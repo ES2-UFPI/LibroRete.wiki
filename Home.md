@@ -242,7 +242,7 @@ Todas as atividades foram realizadas.
 |--------------------|------------------|
 | Data de Início     | 14/01/2025       |
 | Data de Término    | 21/01/2025       |
-| Total de Pontos    | 38               |
+| Total de Pontos    | 52               |
 | Duração            | 7 dias           |
 | Líder              | [Ygor Morais](https://github.com/ygormorais7)|
 
